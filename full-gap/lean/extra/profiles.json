@@ -1,0 +1,26 @@
+{
+  "low": {
+    "base": "r2-low",
+    "files": {
+      "EulerAudit": "src/EulerAudit.lean",
+      "ArithmeticAudit": "src/ArithmeticAudit.lean",
+      "Marked": "src/Marked.lean",
+      "Model": "src/Model.lean",
+      "Decay": "extra/low/Decay.lean",
+      "AuditReference": "extra/low/AuditReference.lean",
+      "Coefficients": "src/Coefficients.lean",
+      "High": "src/High.lean",
+      "AuditLowLimit": "extra/low/AuditLowLimit.lean",
+      "Bridge": "extra/low/Bridge.lean",
+      "Agreement": "extra/low/Agreement.lean"
+    }
+  },
+  "mesh": {
+    "base": "r4-signed",
+    "files": {
+      "Separation": "extra/mesh/Separation.lean",
+      "FarCells": "extra/mesh/FarCells.lean",
+      "Density": "extra/mesh/Density.lean"
+    }
+  }
+}

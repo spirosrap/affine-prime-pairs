@@ -1,4 +1,11 @@
-# Fixed gaps in quadratic compositions over $\mathbb F_{729}$
+# Affine prime pairs over finite fields
+
+**The full gap-one asymptotic over $\mathbb F_{729}$ is open.** For all monics of degree $n$, the new [research update](full-gap/README.md) gives Lean-checked reductions to signed sums, independent checks of specific estimates, and experimental approaches. The missing step is cancellation between the two coupled factorizations. Neither the finite tests nor the informal reductions establish it.
+
+- [Full monic problem and current obstruction](full-gap/README.md) · [Offline builds and boundary tests](full-gap/CHECKS.md) · [Source records](full-gap/SOURCES.tsv)
+- [Original release](PROVENANCE.md) · [Update file list](full-gap/FILES.txt) · [Whole-tree checksums](SHA256SUMS)
+
+## Fixed gaps in quadratic compositions over $\mathbb F_{729}$
 
 For **each nonzero constant gap** $h$ in $\mathbb F_{729}$, a positive limiting fraction of the distinct compositions of $k$ monic quadratics give an irreducible pair $F,F+h$. One can even prescribe an outer prefix that works for six output shifts at once, whatever comes after it. The formal statements and proofs for this field were checked in Lean 4.
 

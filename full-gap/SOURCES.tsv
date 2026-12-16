@@ -1,0 +1,461 @@
+release_path	original	original_sha256	transformation
+checks/caps/compare.py	r7-capped/grid/compare.py	399b13db5d52d38fc7640bac21e5648906c006a4060cfd6708e8a5b6661ec273	verbatim
+checks/cases.json	full-gap-one-balanced-factors-v1-2026-12-16/mask-results.txt	aed3ce841629df64627bff66a3889857b8de6caabf499641fe1a955d1d336caf	stdout digest for research/check_masks.py
+checks/cases.json	full-gap-one-balanced-factors-v1-2026-12-16/negatives.tsv	79c4dc569c932dcabfce13d2a7b4cca9ee4a917115b32f86700a94c49833cb8b	stdout digest for research/negative_tests.py
+checks/cases.json	full-gap-one-balanced-factors-v1-2026-12-16/results.txt	9365c263e17bcd6dabaf346145a8c60b847983149dbfe35f77592ce9dcb038b5	stdout digest for research/check_balanced.py
+checks/cases.json	full-gap-one-capped-triples-v1-2026-12-16/checks.txt	4eca66a65b9f289fcbbba61dcb282797acff4ddb3383f0000f906b63114ecf98	stdout digest for research/check_triples.py
+checks/cases.json	full-gap-one-capped-triples-v1-2026-12-16/local.txt	6d6031bb16c225ac3e7f52164d6dfbd85d82219da0e0aeb728b3fe7cfbdb8613	stdout digest for research/local.py
+checks/cases.json	full-gap-one-conditional-divisors-v1-2026-12-16/conditional-results.txt	8da484fbee4815c3897b09641c769cf2c57ba5666fd6ab198aceffb7f6232332	stdout digest for research/check_conditional.py
+checks/cases.json	full-gap-one-conditional-divisors-v1-2026-12-16/counterexample.txt	f9211b6dd984c1b894d45ea9cb51cec7a0379e86e03fbfea8266bb245e32e544	stdout digest for research/counterexample.py
+checks/cases.json	full-gap-one-conditional-divisors-v1-2026-12-16/partners.tsv	f4f0aa34f9ddfc9825db2479be98fd2e46e82aa204ee14957b3de2e0d3c09e87	stdout digest for research/partner.py
+checks/cases.json	full-gap-one-conditional-divisors-v1-2026-12-16/probe-results.txt	f22879bba5ddcc7b2bbbf13df9389d05ef8a2ff8a25000b5c86d8ba8374d2c8a	stdout digest for research/probe.cpp
+checks/cases.json	full-gap-one-conditional-divisors-v1-2026-12-16/tower-check-results.txt	bdb43f2f03ab44193b72e23e7f612f1740643772b68f4a8a9e5f8234ed63e520	stdout digest for research/tower_check.py
+checks/cases.json	full-gap-one-joint-inverses-v1-2026-12-16/joint-results.txt	32082f428b4230459ea424ef8a07854c832cab16a6e42840b059a7f506d913b0	stdout digest for research/check_joint.py
+checks/cases.json	full-gap-one-paired-rough-balancing-v1-2026-12-16/checks.txt	95ad4547ca9e00b9a1aac4d61a42a4e4e83e3b28714a0870583abfdccf09fe0f	stdout digest for research/check_paired.py
+checks/cases.json	full-gap-one-regrouping-v1-2026-12-16/results.txt	083f2bc8076a39a534bc841fddaa200c34ff98922fa3899570e3c99d2406e1dc	stdout digest for research/check_regrouping.py
+checks/cases.json	full-gap-one-rough-transfer-v1-2026-12-16/checks.txt	be1da971bab2d10718a622ffd51e569736e7daeeb13a6f6f31b043dc2e2da7cf	stdout digest for research/checks.py
+checks/cases.json	full-gap-one-rough-transfer-v1-2026-12-16/transfer-results.txt	cb61c0b4bcee043f8366305c1c1a333bfa7903adb36f784b9e280033980d8520	stdout digest for research/transfer-checks.py
+checks/cases.json	full-gap-one-signed-denominators-v1-2026-12-16/extra-results.txt	c1cb6d043b9728d22da05bd560dbe749589937ece87f955e77649112a15bc804	stdout digest for research/checks_extra.py
+checks/cases.json	full-gap-one-signed-denominators-v1-2026-12-16/inverse-results.txt	7872f5e0e4ebc3c074ecb7b8b4366b4d0a66c55b150d15a71e611e6168267722	stdout digest for research/verify_inverse.py
+checks/cases.json	full-gap-one-signed-denominators-v1-2026-12-16/projector-results.txt	2affd2aef77276c37214d4be18c20aaf288093d381bd9b611c3782fca1c14c14	stdout digest for research/check_projections.py
+checks/cases.json	full-gap-one-signed-dispersion-v1-2026-12-16/center-results.txt	3f50608251454aaf0e488f862abaf78e901d7d75adc521bce99e25eac8f48339	stdout digest for research/check_center.py
+checks/cases.json	full-gap-one-signed-dispersion-v1-2026-12-16/switch-results.txt	ce3514d1ed3c35a5aace2d0c1a88af0d7f60ab9de94471797654da7c4742c718	stdout digest for research/check_switch.py
+checks/cases.json	independent-balanced-audit-20261216T210748Z/conditional_test.txt	1a277964ba01d4d0a8583d1b1c46d597bd2466a080af9520b22cd393a4779793	stdout digest for late/conditional_test.py
+checks/cases.json	independent-balanced-audit-20261216T210748Z/independent.txt	6d061dc9c90e86617ef86120ff32bec171df84d85b29ff7f9188e3f2695b4146	stdout digest for late/independent.py
+checks/cases.json	independent-balanced-audit-20261216T210748Z/tower.txt	293ebe12fe36a0dd03d6bce41dd51098e71d28f337823a38f42472feb65b7412	stdout digest for late/tower.py
+checks/cases.json	independent-conditional-audit-20261216T211802Z/rows-confirmed.log	dd5643cfebd47e9829ce9cc64926c9a6dd40547006a7f02c964f100b1497f560	stdout digest for late/check_rows.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/centered-correlation/results.txt	89688530721a22124cca192564d416260185bd20b57c191c48ab40f816080154	stdout digest for early/centered-correlation/check.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/fourier-bin-obstruction/test-results.txt	ddb4a0d7641fb32a60a8fd7b09f023d6e6e8c141b0e9e0c9573a428a4d7223ba	stdout digest for early/fourier-bin-obstruction/check.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/independent-results.txt	77655d7080460fa5e77276fc3d607dacae28ed9bbcd70a66290265b90840ac99	stdout digest for early/independent_checks.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/logarithmic-gcd/results.txt	6b758ce50df03e427e4cc42cd8e9c05bf61b08c24fd49d88f5d10a6c869fb74d	stdout digest for early/logarithmic-gcd/check.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/primitive-results.txt	5978e463aa3a7ecb09f9c3b1311c386d76b1ddc5b2a7ec2c89852a086a85d432	stdout digest for early/primitive_checks.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/reduced-denominator-lemma/tests.txt	77655d7080460fa5e77276fc3d607dacae28ed9bbcd70a66290265b90840ac99	stdout digest for early/reduced-denominator-lemma/checks.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/residual-correlation/results.txt	1a842fc66681042c8b6c95d591d4956cb7e1ea1230a56d07298fbff8ea683a27	stdout digest for early/residual-correlation/check.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/signed-v1-20261216T204529Z/edge-results.txt	9f08c81477e20c728022a594fa8ee4fcf2d4ed57d187f48cd04a14e90fd1e80e	stdout digest for early/signed-v1/edge_checks.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/transfer-v1/cross-results.txt	34ccca6fb02be50b0e598a8f3a8ec115c2bb36701b6e68de5db275fc9cdfc4ee	stdout digest for early/transfer-v1/cross_checks.py
+checks/cases.json	independent-gap-one-audit-20261216T203038Z/transfer-v1/project-results.txt	df61370a79dc144be5005debae95ecc0854b9ed76bd1f728dffb0e7c04445676	stdout digest for early/transfer-v1/project_checks.py
+checks/cases.json	independent-joint-audit-20261216T212558Z/edges.txt	97a1740bd9afea6f6fcbc05f356862795537a0460c631fe04832b35d4269af3f	stdout digest for late/check_edges.py
+checks/cases.json	independent-joint-audit-20261216T212558Z/moments-confirmed.txt	d526290ad4b8703aad8fa1156f42b122834cb26802945bf9ce5388c826f56a2e	stdout digest for late/check_moments.py
+checks/cases.json	independent-paired-audit-20261216T213502Z/coefficients.txt	a6f985200b92ddb53bb28196a4935096e6a69e88a71f8d40c467795c3b69fd98	stdout digest for late/verify_coefficients.py
+checks/cases.json	independent-paired-audit-20261216T213502Z/independent.txt	1ec32b7ede961258aaafda74020bf5f86564a1b6b8986483d4648565c81c1b91	stdout digest for late/verify_paired.py
+checks/cases.json	r7-capped/grid/results.txt	12b4657568da8b8c6c1f161d652a640293f74b619b5c2f1e8ec17ae19be915f0	stdout digest for caps/compare.py
+checks/early/centered-correlation/arithmetic.py	independent-gap-one-audit-20261216T203038Z/centered-correlation/arithmetic.py	3fbe56c0ee1ef0e6a849decf51a2037cb9ccbf210835edbc57044fc82482ebab	verbatim
+checks/early/centered-correlation/check.py	independent-gap-one-audit-20261216T203038Z/centered-correlation/check.py	6afdca74ad835bef2d681468af0e368f4d349f2c741a7a19e76a5de8d345bd2c	trim final blank lines
+checks/early/fourier-bin-obstruction/check.py	independent-gap-one-audit-20261216T203038Z/fourier-bin-obstruction/check.py	422112864f015014710fe760eb046d5dc547cb900f42e131b3ff20d91d0f0131	verbatim
+checks/early/independent_checks.py	independent-gap-one-audit-20261216T203038Z/independent_checks.py	fe9791dd6ee696c0e091e11d1b1ccee8eac77dd48ace44865da608410d9857d0	verbatim
+checks/early/logarithmic-gcd/check.py	independent-gap-one-audit-20261216T203038Z/logarithmic-gcd/check.py	a2e10b57742f1ba74bf05b898eab0013c0c17f558b726e965b7d5b7c8a8fc2b3	trim final blank lines
+checks/early/primitive_checks.py	independent-gap-one-audit-20261216T203038Z/primitive_checks.py	87f2a847ca9eac7dfee0db514ed90fabb6e7c0dfe6009ec21c9b1b89d3b64d8e	trim final blank lines
+checks/early/reduced-denominator-lemma/checks.py	independent-gap-one-audit-20261216T203038Z/reduced-denominator-lemma/checks.py	3fbe56c0ee1ef0e6a849decf51a2037cb9ccbf210835edbc57044fc82482ebab	verbatim
+checks/early/residual-correlation/arithmetic.py	independent-gap-one-audit-20261216T203038Z/residual-correlation/arithmetic.py	3fbe56c0ee1ef0e6a849decf51a2037cb9ccbf210835edbc57044fc82482ebab	verbatim
+checks/early/residual-correlation/check.py	independent-gap-one-audit-20261216T203038Z/residual-correlation/check.py	f106b3a9c8042c2216c1e5d7699f78b1d8fa5ab4d4a642e448c54b9d4ffbdb57	trim final blank lines
+checks/early/signed-v1/edge_checks.py	independent-gap-one-audit-20261216T203038Z/signed-v1-20261216T204529Z/edge_checks.py	0997bdc72df91f67ff69f87c1c3e6e44e1887151187d49333ad7739e0eef3ac6	trim final blank lines
+checks/early/transfer-v1/cross_checks.py	independent-gap-one-audit-20261216T203038Z/transfer-v1/cross_checks.py	b182e019f74d81e440f82f7b398a93605e2906c2567525210348e6c5f8189953	trim final blank lines
+checks/early/transfer-v1/project_checks.py	independent-gap-one-audit-20261216T203038Z/transfer-v1/project_checks.py	f59bbf02f83bbf0e146a96ce49cbd26370d49d733ecd85c0bfb8858e8afbdd9c	trim final blank lines
+checks/late/arithmetic.py	independent-balanced-audit-20261216T210748Z/arithmetic.py	3fbe56c0ee1ef0e6a849decf51a2037cb9ccbf210835edbc57044fc82482ebab	verbatim
+checks/late/check_edges.py	independent-joint-audit-20261216T212558Z/check_edges.py	49c99309934a84ea2dbde45d5338d1f1b3cf0d7b78dc74fdfd2a84b4cca99283	trim final blank lines
+checks/late/check_moments.py	independent-joint-audit-20261216T212558Z/check_moments.py	4009b7d6ab8d52f084541d0a8fe1051db5301cad7296f536b8493e4ec7bb8786	verbatim
+checks/late/check_rows.py	independent-conditional-audit-20261216T211802Z/independent/check_rows.py	3ed301d42b8f2eaed31ffa91921d2fbc8b47aaaae197bb9bf715c610814f37dd	remove local manifest check and output writes, retarget fixture, assert correction rows
+checks/late/conditional_test.py	independent-balanced-audit-20261216T210748Z/conditional_test.py	847a25dd2ab7a1883a3e5163bc99ab23b8576809a92315fa0b7f3994244ea47d	verbatim
+checks/late/correction-terms.tsv	independent-conditional-audit-20261216T211802Z/correction-terms.tsv	3057d468e61a15393254e0dfbd52d135be32118312c73c6582dec37bc83de77e	verbatim
+checks/late/independent.py	independent-balanced-audit-20261216T210748Z/independent.py	eae77fe82976a9e0f4acdf236a6372baf1962315af2d8050a2dd884ef59b20ad	verbatim
+checks/late/tower.py	independent-balanced-audit-20261216T210748Z/tower.py	e74c4a6827d0640ced342d4086b1c8588980b9f383bc8140a8001fe8e44bc148	verbatim
+checks/late/verify_coefficients.py	independent-paired-audit-20261216T213502Z/verify_coefficients.py	71962236fa25b53e201b200d0146251cbf59f49ba9751777a616cae556b159fd	trim final blank lines
+checks/late/verify_paired.py	independent-paired-audit-20261216T213502Z/verify_paired.py	5d70ea7cb82d2253192a6db4dffdfd612dad8c055e9149bb7d3edf1303dda9e3	trim final blank lines
+checks/research/check_balanced.py	full-gap-one-balanced-factors-v1-2026-12-16/check_balanced.py	95652be671a489f5339b680e971eae1adecccea1ef5f19181d8ca86cb29d87b1	trim final blank lines
+checks/research/check_center.py	full-gap-one-signed-dispersion-v1-2026-12-16/check_center.py	4a0fd16d1cf265f4b4e0bb10c2f4aa40a0ad8530cf7d5ef2734d41eb79dece72	trim final blank lines
+checks/research/check_conditional.py	full-gap-one-conditional-divisors-v1-2026-12-16/check_conditional.py	731e63c0bd690eb20b615c3b4d1b7e998b1a8d53c28826eef1e4d133b7f29722	trim final blank lines
+checks/research/check_joint.py	full-gap-one-joint-inverses-v1-2026-12-16/check_joint.py	0c3cca21fe4c7f90090978e2b92772d6fd0f0b555a440c0d087038136cb14e77	trim final blank lines
+checks/research/check_masks.py	full-gap-one-balanced-factors-v1-2026-12-16/check_masks.py	f51a4717a661b5aea055d2b84e70d3d1f69033606d495ffe9613672ac08a4f2c	trim final blank lines
+checks/research/check_paired.py	full-gap-one-paired-rough-balancing-v1-2026-12-16/check_paired.py	fd43029a5484134a12bb6ff64bf1ff2931dc09770b326c34594fe86115eeabcf	trim final blank lines
+checks/research/check_projections.py	full-gap-one-signed-denominators-v1-2026-12-16/check_projections.py	8f5d5da8b39fc3550f74785899257b4cec594eec105bd0078edc9bfc5499bfd9	trim final blank lines
+checks/research/check_regrouping.py	full-gap-one-regrouping-v1-2026-12-16/check_regrouping.py	28722b41aa2363c06cd2bbf0ddcad74de56dd64a246df215a6aa72dca3e4fc76	trim final blank lines
+checks/research/check_switch.py	full-gap-one-signed-dispersion-v1-2026-12-16/check_switch.py	9c9529d888f2678b35bc7d13ff74b66c5d7090995e847ebe644ae43e94c27642	trim final blank lines
+checks/research/check_triples.py	full-gap-one-capped-triples-v1-2026-12-16/check_triples.py	f978b18c5b455ee48dbe52e91b7ed7741f4016808d849611201b8520d0cc5619	trim final blank lines
+checks/research/checks.py	full-gap-one-rough-transfer-v1-2026-12-16/checks.py	1d0f9b1b1063eff837bc2c248798a2d73671cb4249a113e98da5ea20901e4e9e	trim final blank lines
+checks/research/checks_extra.py	full-gap-one-signed-denominators-v1-2026-12-16/checks_extra.py	feb6b62b2a3c8dae0d09dd31f9aa857111e227602f352259dfc48b99531eb59a	trim final blank lines
+checks/research/counterexample.py	full-gap-one-conditional-divisors-v1-2026-12-16/counterexample.py	a97118257217fdedfc46c063f53c57a4bcefc80835af584635d518c06b45336a	trim final blank lines
+checks/research/field.py	full-gap-one-regrouping-v1-2026-12-16/field.py	864abdee15c31d75e99339003eb06c3268f979d7c313ba879a0a67da8f6dd413	verbatim
+checks/research/local.py	full-gap-one-capped-triples-v1-2026-12-16/local.py	619401be77a03a5cdf25dfa4e166010edac967b331621b6876e4e5e75e8b3fcf	trim final blank lines
+checks/research/negative_tests.py	full-gap-one-balanced-factors-v1-2026-12-16/negative_tests.py	cca368f73b37af5d0783f921e467ccc6421014fac8d1cf548919de52ce62dcba	trim final blank lines
+checks/research/partner.py	full-gap-one-conditional-divisors-v1-2026-12-16/partner.py	ad85f2bce949b01d6c429da4683ff7a1c9101a6f7f7ece7e6cb7c9a8e964f2bb	trim final blank lines
+checks/research/partners.tsv	full-gap-one-conditional-divisors-v1-2026-12-16/partners.tsv	f4f0aa34f9ddfc9825db2479be98fd2e46e82aa204ee14957b3de2e0d3c09e87	verbatim
+checks/research/probe.cpp	full-gap-one-conditional-divisors-v1-2026-12-16/probe.cpp	257086a8fd36e3c31986d8f225532be9070adc13a489a05648de1e2935aded06	trim final blank lines
+checks/research/tower_check.py	full-gap-one-conditional-divisors-v1-2026-12-16/tower_check.py	934bc2d269a65bcabed5fddf75ed256a99c5e076fa57ff0b0973f19df6ced138	trim final blank lines
+checks/research/transfer-checks.py	full-gap-one-rough-transfer-v1-2026-12-16/transfer-checks.py	d7207ad8deb22060f84a563cfae714e32520bc78600fdd72f8feee083c3e221a	trim final blank lines
+checks/research/verify_inverse.py	full-gap-one-signed-denominators-v1-2026-12-16/verify_inverse.py	fdfb566570182f0e8694135ae9faaae77f81f9191595d13711d489ee5b44d550	trim final blank lines
+formal-reviews/capped.md	r7-capped/README.md	38a51a20675d6de25e1dad53b42cac6999e590a2754e8cac84e11c9b9108a1b0	notice,links,whitespace,excerpt L1-3 40-108
+formal-reviews/centered.md	audit-centered/AUDIT.md	d1b38aa7774df6486c6ffe7c386e75b09a4ca1ace7711cd0beeadad195b5b3e3	notice,links,whitespace,excerpt L1-3 29-63,trim L55
+formal-reviews/high.md	audit-high/HIGH.md	acb35ae9e7d576ab97697b3090bce8b66705e5154a078e225c1220d1808cf629	notice,links,whitespace,excerpt L1-3 7-20
+formal-reviews/interior.md	audit-joint-math/RESULTS.md	c5b5db72bb9fe152a07d92fbaddcd0418f97bc62e394a6d9f9389d605346cd00	notice,links,whitespace,excerpt L3 7-48,title
+formal-reviews/joint.md	audit-joint/AUDIT.md	47e5af3fc0b214987db9bb959d6b78072c13c5160185d2c31c45239c00660960	notice,links,whitespace,excerpt L1-3 36-75
+formal-reviews/low.md	audit-low-review/AUDIT.md	39aef6fe79ca58efae074aca612acc420b4264f909a1af499b1b4e7dff7eddfd	notice,links,whitespace,excerpt L1-33 46-117
+formal-reviews/mesh.md	audit-signed/MESH.md	74177e88c72f17179211ea5214549df7454cb404e7e8c5615aad6af528b2b429	notice,links,whitespace,excerpt L1-24
+formal-reviews/precursor.md	r7-capped/INTERIOR.md	49b0c4bfa15c3cd99262a5d9b66f80b2d64b106d2aaee5eb0a2eed0452e48395	notice,links,whitespace,excerpt L1-25
+formal-reviews/refine.md	audit-centered-proofs/RESULTS.md	85d06f03011790445fe1cd98a7a3f0a3879eb614229a02eae8c899bd245e3c61	notice,links,whitespace,excerpt L1-3 7-45
+formal-reviews/sieve.md	audit-sieve/AUDIT.md	c571896d9a9e2773f8e395de914159e51cd970ee470c3f8be2cc8f95ee411f7a	notice,links,whitespace,excerpt L1-3 13-30,trim L29
+formal-reviews/signed.md	audit-signed/AUDIT.md	ba71f316e69c77db572119794dcca55b5f41e9e65ce4646d7d1e795d8c22b079	notice,links,whitespace,excerpt L1-3 15-42
+lean/ReviewReplay.lean	r7-capped/ReviewReplay.lean	947a89e18311b8b6b5dc0c63ea1691e00dd85c049055534b1d35cc605b76a598	verbatim
+lean/extra/low/Agreement.lean	audit-low/checks/Agreement.lean	6468fa0119b04c8837b35cac1751485f2aa988e0f83efc706b54de088954c4ae	verbatim
+lean/extra/low/AuditLowLimit.lean	audit-low/checks/AuditLowLimit.lean	5274788bbd030eff4e3f7ad9390e9b5396cf8de917a4a3ab681de76f57368dd0	verbatim
+lean/extra/low/AuditReference.lean	audit-high/clean/checks/AuditReference.lean	37aa1494f177c710753cbb3a4d3d1a14301a6ba9572f03deb871ee8e46016a51	verbatim
+lean/extra/low/AuditReference.lean	audit-low/checks/AuditReference.lean	37aa1494f177c710753cbb3a4d3d1a14301a6ba9572f03deb871ee8e46016a51	verbatim
+lean/extra/low/Bridge.lean	audit-low/checks/Bridge.lean	8efc0f30537e13762c393cec8cf24b3df54200668a529b51cc3b8259eb079bc2	verbatim
+lean/extra/low/Decay.lean	audit-high/clean/checks/Decay.lean	bfc1992738f2164b756f8570ef7aec9e5da746254768f644b9d01867a4a130d2	verbatim
+lean/extra/low/Decay.lean	audit-low/checks/Decay.lean	bfc1992738f2164b756f8570ef7aec9e5da746254768f644b9d01867a4a130d2	verbatim
+lean/extra/mesh/Density.lean	audit-mesh/checks/Density.lean	fea990a8ce48d6aac7d10f84c4443c474d73cdec2b3cfbcdd5508d186396c2f6	verbatim
+lean/extra/mesh/FarCells.lean	audit-mesh/checks/FarCells.lean	f21c286c23003e32566bc286f02533c1394f2d1ec8a2598a3bf883e1ef54c3ca	verbatim
+lean/extra/mesh/Separation.lean	audit-mesh/checks/Separation.lean	1586ce78a0a2b87d4ed300309376872ff19aff54e50d8aba1e649a99d403b86e	verbatim
+lean/modules.json	r1-det/modules	ee5a2f6c741ca4486efb236580b0812a9dc35226a0470035a36c38ed31d14b01	LF list to JSON array
+lean/modules.json	r2-low/modules	b89f5cddec2bf51c42b1536afd94f5de11c6e48369af99f236357d5868e91084	LF list to JSON array
+lean/modules.json	r3-sieve/modules	112d8129be33aa5a3f2eff5803342fad58b2b535a2a53487c9cdeca4ac5d2360	LF list to JSON array
+lean/modules.json	r4-signed/modules	92aedff71718e0e075912d88ca1148e0c32c3e23a4054313bb3a475571a03d9f	LF list to JSON array
+lean/modules.json	r5-centered/modules	892de1aabec1dc14c3df004d3f515afd988680376b0e478faa556c14a93adce7	LF list to JSON array
+lean/modules.json	r6-joint/modules	a6f5628460815fdde367e72cd238ee1600c04bd5b0362424177c7d93cee5d1ef	LF list to JSON array
+lean/modules.json	r7-capped/modules	cd5bd30455fd4fb3e13f40e145c2099b4ae477fe2c17001441353eef1a8b8475	LF list to JSON array
+lean/src/ActualLow.lean	r2-low/src/ActualLow.lean	b7e7d64bc72368ba034f220180e353d58302e3212e66aea1017635c312c6fb80	verbatim
+lean/src/ActualLow.lean	r3-sieve/src/ActualLow.lean	b7e7d64bc72368ba034f220180e353d58302e3212e66aea1017635c312c6fb80	verbatim
+lean/src/ActualLow.lean	r4-signed/src/ActualLow.lean	b7e7d64bc72368ba034f220180e353d58302e3212e66aea1017635c312c6fb80	verbatim
+lean/src/ActualLow.lean	r5-centered/src/ActualLow.lean	b7e7d64bc72368ba034f220180e353d58302e3212e66aea1017635c312c6fb80	verbatim
+lean/src/ActualLow.lean	r6-joint/src/ActualLow.lean	b7e7d64bc72368ba034f220180e353d58302e3212e66aea1017635c312c6fb80	verbatim
+lean/src/ActualLow.lean	r7-capped/src/ActualLow.lean	b7e7d64bc72368ba034f220180e353d58302e3212e66aea1017635c312c6fb80	verbatim
+lean/src/ArithmeticAudit.lean	audit-high/clean/checks/ArithmeticAudit.lean	c660abd967b2af876fba566864b414d44d635b1b4bc7dadc933a7279a9ceb11d	verbatim
+lean/src/ArithmeticAudit.lean	audit-low/checks/ArithmeticAudit.lean	c660abd967b2af876fba566864b414d44d635b1b4bc7dadc933a7279a9ceb11d	verbatim
+lean/src/ArithmeticAudit.lean	r6-joint/src/ArithmeticAudit.lean	c660abd967b2af876fba566864b414d44d635b1b4bc7dadc933a7279a9ceb11d	verbatim
+lean/src/AuditReference.lean	r6-joint/src/AuditReference.lean	03bc9798caf6be16523622770ffe8e5a74bc9b4c2f0500d04c9bfe39ce172ba1	verbatim
+lean/src/Balanced.lean	r6-joint/src/Balanced.lean	f290b2a1eaa27975adaf45815a0b1162c8a38207c08ed49700b11cd3772b77f1	verbatim
+lean/src/Balanced.lean	r7-capped/src/Balanced.lean	f290b2a1eaa27975adaf45815a0b1162c8a38207c08ed49700b11cd3772b77f1	verbatim
+lean/src/Blocks.lean	r1-det/src/Blocks.lean	ead7e35e0aea50c17e7e4434bf0899e75ef82dc22322ba76150fcaff40a42611	verbatim
+lean/src/Blocks.lean	r2-low/src/Blocks.lean	ead7e35e0aea50c17e7e4434bf0899e75ef82dc22322ba76150fcaff40a42611	verbatim
+lean/src/Blocks.lean	r3-sieve/src/Blocks.lean	ead7e35e0aea50c17e7e4434bf0899e75ef82dc22322ba76150fcaff40a42611	verbatim
+lean/src/Blocks.lean	r4-signed/src/Blocks.lean	ead7e35e0aea50c17e7e4434bf0899e75ef82dc22322ba76150fcaff40a42611	verbatim
+lean/src/Blocks.lean	r5-centered/src/Blocks.lean	ead7e35e0aea50c17e7e4434bf0899e75ef82dc22322ba76150fcaff40a42611	verbatim
+lean/src/Blocks.lean	r6-joint/src/Blocks.lean	ead7e35e0aea50c17e7e4434bf0899e75ef82dc22322ba76150fcaff40a42611	verbatim
+lean/src/Blocks.lean	r7-capped/src/Blocks.lean	ead7e35e0aea50c17e7e4434bf0899e75ef82dc22322ba76150fcaff40a42611	verbatim
+lean/src/Bridge.lean	r6-joint/src/Bridge.lean	97710a4c1ec036538ec92a72df2aeba7104e78f597ac2612ee40a2b8cfd50d39	verbatim
+lean/src/Bulk.lean	audit-high/clean/checks/Bulk.lean	4b93327c32fd5f9c283e6b06ea714975a3a652f89bd3c1948e3ecc9ccf4ca504	verbatim
+lean/src/Bulk.lean	r6-joint/src/Bulk.lean	4b93327c32fd5f9c283e6b06ea714975a3a652f89bd3c1948e3ecc9ccf4ca504	verbatim
+lean/src/CRT.lean	r1-det/src/CRT.lean	b5965e8eb9805b931fe0e9ffc21999ff6e0ddfa0dcfeae9a590c4adaf7809803	verbatim
+lean/src/CRT.lean	r2-low/src/CRT.lean	b5965e8eb9805b931fe0e9ffc21999ff6e0ddfa0dcfeae9a590c4adaf7809803	verbatim
+lean/src/CRT.lean	r3-sieve/src/CRT.lean	b5965e8eb9805b931fe0e9ffc21999ff6e0ddfa0dcfeae9a590c4adaf7809803	verbatim
+lean/src/CRT.lean	r4-signed/src/CRT.lean	b5965e8eb9805b931fe0e9ffc21999ff6e0ddfa0dcfeae9a590c4adaf7809803	verbatim
+lean/src/CRT.lean	r5-centered/src/CRT.lean	b5965e8eb9805b931fe0e9ffc21999ff6e0ddfa0dcfeae9a590c4adaf7809803	verbatim
+lean/src/CRT.lean	r6-joint/src/CRT.lean	b5965e8eb9805b931fe0e9ffc21999ff6e0ddfa0dcfeae9a590c4adaf7809803	verbatim
+lean/src/CRT.lean	r7-capped/src/CRT.lean	b5965e8eb9805b931fe0e9ffc21999ff6e0ddfa0dcfeae9a590c4adaf7809803	verbatim
+lean/src/CapBracket.lean	r7-capped/src/CapBracket.lean	828fd03d2be668678b867dc18f51c17f463e2fb256783b66089df389f5e2d1a3	verbatim
+lean/src/CapCrossBound.lean	r7-capped/src/CapCrossBound.lean	74a35309a67c60534a635b775322946f38cb75e101f6a9097df3eb1eb09b0aa4	verbatim
+lean/src/CapDifference.lean	r7-capped/src/CapDifference.lean	6ac115b8cfcf199fcc39debbbc45d44e66e6df71f502df20965c9285210f518e	verbatim
+lean/src/CapExamples.lean	r7-capped/src/CapExamples.lean	59328b6b48683134453b54eca46e422013232966a460ad2d211dfb3b9b69e970	verbatim
+lean/src/CapRates.lean	r7-capped/src/CapRates.lean	a4caf947a93ec96712f4ebb3e623f5ca87dd42e1b8e88be71d4a1c375e2b89ff	verbatim
+lean/src/CapRegion.lean	r7-capped/src/CapRegion.lean	45c6069081394f405d04d24e500efb4b2e44fe1cb100c76b0368abd945378860	verbatim
+lean/src/CapWeight.lean	r7-capped/src/CapWeight.lean	e5da9f4d655ee9ce19b0cde3aabed481cfc52cf6e3c24b6dd39ac0d95b893c69	verbatim
+lean/src/CapWeighted.lean	r7-capped/src/CapWeighted.lean	294d71c8e3428720ffcae0f2f85448b9539a2e54b8157c9ed5f45b2db975ce13	verbatim
+lean/src/Capped.lean	r7-capped/src/Capped.lean	be955228a2d459a76add40496f5dedd1c2d512b61b0feb494aebbd66633eb915	verbatim
+lean/src/Center.lean	r5-centered/src/Center.lean	b99bb6dff967654560e616b7dd4ddad40efa23db830224f43aa3d158490a7900	verbatim
+lean/src/Center.lean	r6-joint/src/Center.lean	b99bb6dff967654560e616b7dd4ddad40efa23db830224f43aa3d158490a7900	verbatim
+lean/src/Center.lean	r7-capped/src/Center.lean	b99bb6dff967654560e616b7dd4ddad40efa23db830224f43aa3d158490a7900	verbatim
+lean/src/ClassMean.lean	audit-high/clean/checks/ClassMean.lean	1496c2fc20fc9a2c2acea725ed9145d7b1051761a8ca20ab896997f9029da1c3	verbatim
+lean/src/ClassMean.lean	r6-joint/src/ClassMean.lean	1496c2fc20fc9a2c2acea725ed9145d7b1051761a8ca20ab896997f9029da1c3	verbatim
+lean/src/Coefficients.lean	audit-high/clean/checks/Coefficients.lean	841db8c6feb60c0b511fc462374803a573f76dc9ceb2dc73e43c6537d5e04b23	verbatim
+lean/src/Coefficients.lean	audit-low/checks/Coefficients.lean	841db8c6feb60c0b511fc462374803a573f76dc9ceb2dc73e43c6537d5e04b23	verbatim
+lean/src/Coefficients.lean	r6-joint/src/Coefficients.lean	841db8c6feb60c0b511fc462374803a573f76dc9ceb2dc73e43c6537d5e04b23	verbatim
+lean/src/Comparison.lean	r4-signed/src/Comparison.lean	77d218e048eebea7a92aaf5ef8ce82cbea084b4a871e53a027c02211929cd493	verbatim
+lean/src/Comparison.lean	r5-centered/src/Comparison.lean	77d218e048eebea7a92aaf5ef8ce82cbea084b4a871e53a027c02211929cd493	verbatim
+lean/src/Comparison.lean	r6-joint/src/Comparison.lean	77d218e048eebea7a92aaf5ef8ce82cbea084b4a871e53a027c02211929cd493	verbatim
+lean/src/Comparison.lean	r7-capped/src/Comparison.lean	77d218e048eebea7a92aaf5ef8ce82cbea084b4a871e53a027c02211929cd493	verbatim
+lean/src/ComplementSign.lean	r5-centered/src/ComplementSign.lean	f13fd97f7a3468f9573080a2643642dc4541eddef4951120d67662e61cae41e3	verbatim
+lean/src/ComplementSign.lean	r6-joint/src/ComplementSign.lean	f13fd97f7a3468f9573080a2643642dc4541eddef4951120d67662e61cae41e3	verbatim
+lean/src/ComplementSign.lean	r7-capped/src/ComplementSign.lean	f13fd97f7a3468f9573080a2643642dc4541eddef4951120d67662e61cae41e3	verbatim
+lean/src/Constant.lean	r1-det/src/Constant.lean	b59bf967ad7d9b01b3ca095faabde1b0c80d11073b0a5079f0677e3ca79a2ec8	verbatim
+lean/src/Constant.lean	r2-low/src/Constant.lean	b59bf967ad7d9b01b3ca095faabde1b0c80d11073b0a5079f0677e3ca79a2ec8	verbatim
+lean/src/Constant.lean	r3-sieve/src/Constant.lean	b59bf967ad7d9b01b3ca095faabde1b0c80d11073b0a5079f0677e3ca79a2ec8	verbatim
+lean/src/Constant.lean	r4-signed/src/Constant.lean	b59bf967ad7d9b01b3ca095faabde1b0c80d11073b0a5079f0677e3ca79a2ec8	verbatim
+lean/src/Constant.lean	r5-centered/src/Constant.lean	b59bf967ad7d9b01b3ca095faabde1b0c80d11073b0a5079f0677e3ca79a2ec8	verbatim
+lean/src/Constant.lean	r6-joint/src/Constant.lean	b59bf967ad7d9b01b3ca095faabde1b0c80d11073b0a5079f0677e3ca79a2ec8	verbatim
+lean/src/Constant.lean	r7-capped/src/Constant.lean	b59bf967ad7d9b01b3ca095faabde1b0c80d11073b0a5079f0677e3ca79a2ec8	verbatim
+lean/src/Conv.lean	r4-signed/src/Conv.lean	eab821d60eaa9f0eb6377f23b97b690ba945425ff66dc6d563f66ed5f2a12060	verbatim
+lean/src/Conv.lean	r5-centered/src/Conv.lean	eab821d60eaa9f0eb6377f23b97b690ba945425ff66dc6d563f66ed5f2a12060	verbatim
+lean/src/Conv.lean	r6-joint/src/Conv.lean	eab821d60eaa9f0eb6377f23b97b690ba945425ff66dc6d563f66ed5f2a12060	verbatim
+lean/src/Conv.lean	r7-capped/src/Conv.lean	eab821d60eaa9f0eb6377f23b97b690ba945425ff66dc6d563f66ed5f2a12060	verbatim
+lean/src/CoprimePrefix.lean	r5-centered/src/CoprimePrefix.lean	5bb4d94d429d4636e3b8430961891f8ee84aa81705c19de32ceb9cd54fc39cf3	verbatim
+lean/src/CoprimePrefix.lean	r6-joint/src/CoprimePrefix.lean	5bb4d94d429d4636e3b8430961891f8ee84aa81705c19de32ceb9cd54fc39cf3	verbatim
+lean/src/CoprimePrefix.lean	r7-capped/src/CoprimePrefix.lean	5bb4d94d429d4636e3b8430961891f8ee84aa81705c19de32ceb9cd54fc39cf3	verbatim
+lean/src/Cumulative.lean	r4-signed/src/Cumulative.lean	9b2ab7a031030371272de294834705618b0974698ae1de866a0133f397fe3a79	verbatim
+lean/src/Cumulative.lean	r5-centered/src/Cumulative.lean	9b2ab7a031030371272de294834705618b0974698ae1de866a0133f397fe3a79	verbatim
+lean/src/Cumulative.lean	r6-joint/src/Cumulative.lean	9b2ab7a031030371272de294834705618b0974698ae1de866a0133f397fe3a79	verbatim
+lean/src/Cumulative.lean	r7-capped/src/Cumulative.lean	9b2ab7a031030371272de294834705618b0974698ae1de866a0133f397fe3a79	verbatim
+lean/src/Decay.lean	r4-signed/src/Decay.lean	f4818e4e1614fe939fb477b3242c13350b2ede4659d635a0f0c1fc93077a1b7f	verbatim
+lean/src/Decay.lean	r5-centered/src/Decay.lean	f4818e4e1614fe939fb477b3242c13350b2ede4659d635a0f0c1fc93077a1b7f	verbatim
+lean/src/Decay.lean	r6-joint/src/Decay.lean	f4818e4e1614fe939fb477b3242c13350b2ede4659d635a0f0c1fc93077a1b7f	verbatim
+lean/src/Decay.lean	r7-capped/src/Decay.lean	f4818e4e1614fe939fb477b3242c13350b2ede4659d635a0f0c1fc93077a1b7f	verbatim
+lean/src/DeepComparison.lean	r6-joint/src/DeepComparison.lean	1bb31964a2fd2674b539c4c0e4b70031101c6d0203d492c2166e439fdeef24b4	verbatim
+lean/src/Deletion.lean	r1-det/src/Deletion.lean	324e868b3172b7f094edeadd60576eeb4f10585f4040a1e2f7940ecf872a3d7c	verbatim
+lean/src/Deletion.lean	r2-low/src/Deletion.lean	324e868b3172b7f094edeadd60576eeb4f10585f4040a1e2f7940ecf872a3d7c	verbatim
+lean/src/Deletion.lean	r3-sieve/src/Deletion.lean	324e868b3172b7f094edeadd60576eeb4f10585f4040a1e2f7940ecf872a3d7c	verbatim
+lean/src/Deletion.lean	r4-signed/src/Deletion.lean	324e868b3172b7f094edeadd60576eeb4f10585f4040a1e2f7940ecf872a3d7c	verbatim
+lean/src/Deletion.lean	r5-centered/src/Deletion.lean	324e868b3172b7f094edeadd60576eeb4f10585f4040a1e2f7940ecf872a3d7c	verbatim
+lean/src/Deletion.lean	r6-joint/src/Deletion.lean	324e868b3172b7f094edeadd60576eeb4f10585f4040a1e2f7940ecf872a3d7c	verbatim
+lean/src/Deletion.lean	r7-capped/src/Deletion.lean	324e868b3172b7f094edeadd60576eeb4f10585f4040a1e2f7940ecf872a3d7c	verbatim
+lean/src/DeletionEdges.lean	audit-high/clean/checks/DeletionEdges.lean	c08257121bf94aabf6cdba3503759ac17a4f3a38ce479d7f9014d7c1f2502b7c	verbatim
+lean/src/DeletionEdges.lean	r6-joint/src/DeletionEdges.lean	c08257121bf94aabf6cdba3503759ac17a4f3a38ce479d7f9014d7c1f2502b7c	verbatim
+lean/src/DivisorAverage.lean	interior/checks/DivisorAverage.lean	655c7e1f666b0005dffdc5a6913a49325ea0bf7574f71196525ebc64a1be91e0	verbatim
+lean/src/Divisors.lean	r1-det/src/Divisors.lean	98b57a0caac502d484698ca454dbd1298904211f4d8348501798bb228eb866d9	verbatim
+lean/src/Divisors.lean	r2-low/src/Divisors.lean	98b57a0caac502d484698ca454dbd1298904211f4d8348501798bb228eb866d9	verbatim
+lean/src/Divisors.lean	r3-sieve/src/Divisors.lean	98b57a0caac502d484698ca454dbd1298904211f4d8348501798bb228eb866d9	verbatim
+lean/src/Divisors.lean	r4-signed/src/Divisors.lean	98b57a0caac502d484698ca454dbd1298904211f4d8348501798bb228eb866d9	verbatim
+lean/src/Divisors.lean	r5-centered/src/Divisors.lean	98b57a0caac502d484698ca454dbd1298904211f4d8348501798bb228eb866d9	verbatim
+lean/src/Divisors.lean	r6-joint/src/Divisors.lean	98b57a0caac502d484698ca454dbd1298904211f4d8348501798bb228eb866d9	verbatim
+lean/src/Divisors.lean	r7-capped/src/Divisors.lean	98b57a0caac502d484698ca454dbd1298904211f4d8348501798bb228eb866d9	verbatim
+lean/src/EdgeDecay.lean	r6-joint/src/EdgeDecay.lean	bfc1992738f2164b756f8570ef7aec9e5da746254768f644b9d01867a4a130d2	verbatim
+lean/src/Edges.lean	audit-high/clean/checks/Edges.lean	d71648e15986e3a078a253122a416c0dd178ffbc680086b225142c685bd7fefd	verbatim
+lean/src/Edges.lean	r6-joint/src/Edges.lean	d71648e15986e3a078a253122a416c0dd178ffbc680086b225142c685bd7fefd	verbatim
+lean/src/Endpoints.lean	audit-high/clean/checks/Endpoints.lean	9d600013dd79b46a122c2882b0bca5ed5732c9de6252f79c4d425bbc12f20338	verbatim
+lean/src/Endpoints.lean	r6-joint/src/Endpoints.lean	9d600013dd79b46a122c2882b0bca5ed5732c9de6252f79c4d425bbc12f20338	verbatim
+lean/src/EulerAudit.lean	audit-high/clean/checks/EulerAudit.lean	92c5871e0982fc49a3249dded3732b9846267a11c4e1c106d88b4404dd2385ed	verbatim
+lean/src/EulerAudit.lean	audit-low/checks/EulerAudit.lean	92c5871e0982fc49a3249dded3732b9846267a11c4e1c106d88b4404dd2385ed	verbatim
+lean/src/EulerAudit.lean	r6-joint/src/EulerAudit.lean	92c5871e0982fc49a3249dded3732b9846267a11c4e1c106d88b4404dd2385ed	verbatim
+lean/src/Exceptional.lean	r3-sieve/src/Exceptional.lean	a298dc63530edf0b128afc43de2ec3f9c2c38e9b218ab3d8ba1d15484e7e720c	verbatim
+lean/src/Exceptional.lean	r4-signed/src/Exceptional.lean	a298dc63530edf0b128afc43de2ec3f9c2c38e9b218ab3d8ba1d15484e7e720c	verbatim
+lean/src/Exceptional.lean	r5-centered/src/Exceptional.lean	a298dc63530edf0b128afc43de2ec3f9c2c38e9b218ab3d8ba1d15484e7e720c	verbatim
+lean/src/Exceptional.lean	r6-joint/src/Exceptional.lean	a298dc63530edf0b128afc43de2ec3f9c2c38e9b218ab3d8ba1d15484e7e720c	verbatim
+lean/src/Exceptional.lean	r7-capped/src/Exceptional.lean	a298dc63530edf0b128afc43de2ec3f9c2c38e9b218ab3d8ba1d15484e7e720c	verbatim
+lean/src/Excess.lean	r6-joint/src/Excess.lean	707ddb93e990495a593c6479d153a9e571f8de5ad8d87b935331d90fca33acf2	verbatim
+lean/src/Far.lean	r7-capped/src/Far.lean	6c7be31579b1e18f37135e07d5f390ca1f609829cf88c7e4fcf43b2fa6af39d8	verbatim
+lean/src/FixedHit.lean	r7-capped/src/FixedHit.lean	446012effadbd8722ee863081e1c6d54631cec5be21dbcd5aca60e3a4b052a78	verbatim
+lean/src/Flags.lean	r3-sieve/src/Flags.lean	83991c9f49d646df8251ed25eacbfd13135c8ed6e5b2cbea8a94ecc9d74e3336	verbatim
+lean/src/Flags.lean	r4-signed/src/Flags.lean	83991c9f49d646df8251ed25eacbfd13135c8ed6e5b2cbea8a94ecc9d74e3336	verbatim
+lean/src/Flags.lean	r5-centered/src/Flags.lean	83991c9f49d646df8251ed25eacbfd13135c8ed6e5b2cbea8a94ecc9d74e3336	verbatim
+lean/src/Flags.lean	r6-joint/src/Flags.lean	83991c9f49d646df8251ed25eacbfd13135c8ed6e5b2cbea8a94ecc9d74e3336	verbatim
+lean/src/Flags.lean	r7-capped/src/Flags.lean	83991c9f49d646df8251ed25eacbfd13135c8ed6e5b2cbea8a94ecc9d74e3336	verbatim
+lean/src/High.lean	audit-high/clean/checks/High.lean	f8639bc20e1055f592480dbeb8ae89a572fe64e67e4685a996dd3f643e8673c6	verbatim
+lean/src/High.lean	audit-low/checks/High.lean	f8639bc20e1055f592480dbeb8ae89a572fe64e67e4685a996dd3f643e8673c6	verbatim
+lean/src/High.lean	r6-joint/src/High.lean	f8639bc20e1055f592480dbeb8ae89a572fe64e67e4685a996dd3f643e8673c6	verbatim
+lean/src/HighCenter.lean	r5-centered/src/HighCenter.lean	0bf722034e3631f3a79d962a6b875cc2e24f03f87fbf2b106d6e644ecdfa5a60	verbatim
+lean/src/HighCenter.lean	r6-joint/src/HighCenter.lean	0bf722034e3631f3a79d962a6b875cc2e24f03f87fbf2b106d6e644ecdfa5a60	verbatim
+lean/src/HighCenter.lean	r7-capped/src/HighCenter.lean	0bf722034e3631f3a79d962a6b875cc2e24f03f87fbf2b106d6e644ecdfa5a60	verbatim
+lean/src/Imports.lean	r1-det/src/Imports.lean	bec770711528ea88d67dc4ce52b700d13bd51cf1dec3aec50080fd0563a6e962	verbatim
+lean/src/Imports.lean	r2-low/src/Imports.lean	bec770711528ea88d67dc4ce52b700d13bd51cf1dec3aec50080fd0563a6e962	verbatim
+lean/src/Imports.lean	r3-sieve/src/Imports.lean	bec770711528ea88d67dc4ce52b700d13bd51cf1dec3aec50080fd0563a6e962	verbatim
+lean/src/Imports.lean	r4-signed/src/Imports.lean	bec770711528ea88d67dc4ce52b700d13bd51cf1dec3aec50080fd0563a6e962	verbatim
+lean/src/Imports.lean	r5-centered/src/Imports.lean	bec770711528ea88d67dc4ce52b700d13bd51cf1dec3aec50080fd0563a6e962	verbatim
+lean/src/Imports.lean	r6-joint/src/Imports.lean	bec770711528ea88d67dc4ce52b700d13bd51cf1dec3aec50080fd0563a6e962	verbatim
+lean/src/Imports.lean	r7-capped/src/Imports.lean	bec770711528ea88d67dc4ce52b700d13bd51cf1dec3aec50080fd0563a6e962	verbatim
+lean/src/Interior.lean	interior/checks/Interior.lean	a06f5cd5afed1a693296cf460fdb0c4455b4afa54dcf0b8215190bfb4003d225	verbatim
+lean/src/Interior.lean	refine/checks/Interior.lean	a06f5cd5afed1a693296cf460fdb0c4455b4afa54dcf0b8215190bfb4003d225	verbatim
+lean/src/InteriorSum.lean	r7-capped/src/InteriorSum.lean	06ae9c68f02fefb923147d907c59baf49c2d5be28630c533b5e54dae2647697d	verbatim
+lean/src/Inversion.lean	r1-det/src/Inversion.lean	a4350eb2e4aa622911006d89b0f146387c9290e96931b34174c707f184c1c999	verbatim
+lean/src/Inversion.lean	r2-low/src/Inversion.lean	a4350eb2e4aa622911006d89b0f146387c9290e96931b34174c707f184c1c999	verbatim
+lean/src/Inversion.lean	r3-sieve/src/Inversion.lean	a4350eb2e4aa622911006d89b0f146387c9290e96931b34174c707f184c1c999	verbatim
+lean/src/Inversion.lean	r4-signed/src/Inversion.lean	a4350eb2e4aa622911006d89b0f146387c9290e96931b34174c707f184c1c999	verbatim
+lean/src/Inversion.lean	r5-centered/src/Inversion.lean	a4350eb2e4aa622911006d89b0f146387c9290e96931b34174c707f184c1c999	verbatim
+lean/src/Inversion.lean	r6-joint/src/Inversion.lean	a4350eb2e4aa622911006d89b0f146387c9290e96931b34174c707f184c1c999	verbatim
+lean/src/Inversion.lean	r7-capped/src/Inversion.lean	a4350eb2e4aa622911006d89b0f146387c9290e96931b34174c707f184c1c999	verbatim
+lean/src/LinearExact.lean	interior/checks/LinearExact.lean	837780fdd02b3fcdc0923d2a405ef3d595ebd3a8c3b43b16fc046848a1ede420	verbatim
+lean/src/LinearExact.lean	refine/checks/LinearExact.lean	837780fdd02b3fcdc0923d2a405ef3d595ebd3a8c3b43b16fc046848a1ede420	verbatim
+lean/src/LowLimit.lean	r2-low/src/LowLimit.lean	d71a8eb5a671c19bdfeb3f8c0b4fe32f6f2f8426b4fc6bfa9868ec4ab566c607	verbatim
+lean/src/LowLimit.lean	r3-sieve/src/LowLimit.lean	d71a8eb5a671c19bdfeb3f8c0b4fe32f6f2f8426b4fc6bfa9868ec4ab566c607	verbatim
+lean/src/LowLimit.lean	r4-signed/src/LowLimit.lean	d71a8eb5a671c19bdfeb3f8c0b4fe32f6f2f8426b4fc6bfa9868ec4ab566c607	verbatim
+lean/src/LowLimit.lean	r5-centered/src/LowLimit.lean	d71a8eb5a671c19bdfeb3f8c0b4fe32f6f2f8426b4fc6bfa9868ec4ab566c607	verbatim
+lean/src/LowLimit.lean	r6-joint/src/LowLimit.lean	d71a8eb5a671c19bdfeb3f8c0b4fe32f6f2f8426b4fc6bfa9868ec4ab566c607	verbatim
+lean/src/LowLimit.lean	r7-capped/src/LowLimit.lean	d71a8eb5a671c19bdfeb3f8c0b4fe32f6f2f8426b4fc6bfa9868ec4ab566c607	verbatim
+lean/src/Marginal.lean	r6-joint/src/Marginal.lean	c0487a847467e2acdef59bd3df63b95abf2a361a3593678610e14f8820acaaf3	verbatim
+lean/src/MarkRow.lean	r7-capped/src/MarkRow.lean	212702014152962fe43f1078d77c2e65534d7416a6edbcc94576e15de15ed507	verbatim
+lean/src/Marked.lean	audit-high/clean/checks/Marked.lean	d2f311c80b1ea2d79b16c7b82e2876304fa4ac67f9301916bb794bfcc188caf9	verbatim
+lean/src/Marked.lean	audit-low/checks/Marked.lean	d2f311c80b1ea2d79b16c7b82e2876304fa4ac67f9301916bb794bfcc188caf9	verbatim
+lean/src/Marked.lean	r6-joint/src/Marked.lean	d2f311c80b1ea2d79b16c7b82e2876304fa4ac67f9301916bb794bfcc188caf9	verbatim
+lean/src/Mass.lean	r2-low/src/Mass.lean	c79c32b6f2d9a3fe82fc20a32e5db60b4d5866345d084b349ac91efbe5666e73	verbatim
+lean/src/Mass.lean	r3-sieve/src/Mass.lean	c79c32b6f2d9a3fe82fc20a32e5db60b4d5866345d084b349ac91efbe5666e73	verbatim
+lean/src/Mass.lean	r4-signed/src/Mass.lean	c79c32b6f2d9a3fe82fc20a32e5db60b4d5866345d084b349ac91efbe5666e73	verbatim
+lean/src/Mass.lean	r5-centered/src/Mass.lean	c79c32b6f2d9a3fe82fc20a32e5db60b4d5866345d084b349ac91efbe5666e73	verbatim
+lean/src/Mass.lean	r6-joint/src/Mass.lean	c79c32b6f2d9a3fe82fc20a32e5db60b4d5866345d084b349ac91efbe5666e73	verbatim
+lean/src/Mass.lean	r7-capped/src/Mass.lean	c79c32b6f2d9a3fe82fc20a32e5db60b4d5866345d084b349ac91efbe5666e73	verbatim
+lean/src/Mixed.lean	r6-joint/src/Mixed.lean	216cb94f215cea389bf55361047a10541264fb0aed97472698a12e537f561036	verbatim
+lean/src/Mixed.lean	r7-capped/src/Mixed.lean	216cb94f215cea389bf55361047a10541264fb0aed97472698a12e537f561036	verbatim
+lean/src/MixedEstimate.lean	r7-capped/src/MixedEstimate.lean	b43716241caa9dc0532fb9add23f135aeb141078528db12ba71b111ca1887c40	verbatim
+lean/src/MixedMarks.lean	r7-capped/src/MixedMarks.lean	4b6243346f45f8fc5b3aa722973d84524bcf44900f0f2aa90a63fdf6807b7cfa	verbatim
+lean/src/Model.lean	audit-high/clean/checks/Model.lean	d0b5a6c7bce4cf54fe75bac44604c48b986c34dbd0875776cca03624569fea16	verbatim
+lean/src/Model.lean	audit-low/checks/Model.lean	d0b5a6c7bce4cf54fe75bac44604c48b986c34dbd0875776cca03624569fea16	verbatim
+lean/src/Model.lean	r6-joint/src/Model.lean	d0b5a6c7bce4cf54fe75bac44604c48b986c34dbd0875776cca03624569fea16	verbatim
+lean/src/ModelContribution.lean	r4-signed/src/ModelContribution.lean	1ba25d72967c6bbbea35d2498afb90ca0092cb247812c0c7d04cab4ce7302447	verbatim
+lean/src/ModelContribution.lean	r5-centered/src/ModelContribution.lean	1ba25d72967c6bbbea35d2498afb90ca0092cb247812c0c7d04cab4ce7302447	verbatim
+lean/src/ModelContribution.lean	r6-joint/src/ModelContribution.lean	1ba25d72967c6bbbea35d2498afb90ca0092cb247812c0c7d04cab4ce7302447	verbatim
+lean/src/ModelContribution.lean	r7-capped/src/ModelContribution.lean	1ba25d72967c6bbbea35d2498afb90ca0092cb247812c0c7d04cab4ce7302447	verbatim
+lean/src/OrderedBound.lean	r7-capped/src/OrderedBound.lean	fff42f98c4249cc5c9b5389892b6b7e6d9342380a0539d6b31849955154f06b5	verbatim
+lean/src/OrderedExpansion.lean	r7-capped/src/OrderedExpansion.lean	b3a51086bbdcc05b844fa2f80cbc205bd758cd1067c595b23e28189e888a042c	verbatim
+lean/src/OrderedReciprocity.lean	r7-capped/src/OrderedReciprocity.lean	d7491855454d92f3cb55f8e607eb7e986d3367ff588fe23928990d0811f33019	verbatim
+lean/src/OrderedSwitch.lean	r7-capped/src/OrderedSwitch.lean	6ed8ef87cea067b3372639638917ac76643c8fb8d0fe18b0ddb82259ad54096a	verbatim
+lean/src/Oscillation.lean	audit-high/clean/checks/Oscillation.lean	433158f9464343ebeb3bf033455d06f600ed9397c63f5f5f76978b605fb1e0fa	verbatim
+lean/src/Oscillation.lean	r6-joint/src/Oscillation.lean	433158f9464343ebeb3bf033455d06f600ed9397c63f5f5f76978b605fb1e0fa	verbatim
+lean/src/Outside.lean	r7-capped/src/Outside.lean	2d7bdce8152deabbbb11118dc634e2738d30fa462128958342089d79aa9fe1c1	verbatim
+lean/src/Parity.lean	r5-centered/src/Parity.lean	427de1c344a972a775fe1bd18f4793560fd119466a43f92033dc1e32187fe5d4	verbatim
+lean/src/Parity.lean	r6-joint/src/Parity.lean	427de1c344a972a775fe1bd18f4793560fd119466a43f92033dc1e32187fe5d4	verbatim
+lean/src/Parity.lean	r7-capped/src/Parity.lean	427de1c344a972a775fe1bd18f4793560fd119466a43f92033dc1e32187fe5d4	verbatim
+lean/src/Partner.lean	interior/checks/Partner.lean	f46b43cd6aed9d21c9be996c341ac0a3be9b8b5b9b8f6909ffcc56ff5b7a40d2	verbatim
+lean/src/Powers.lean	r1-det/src/Powers.lean	aa62eb1c415caf292a0db0992a5a664305ce8d67f00bb364b96c7d95ad8aafac	verbatim
+lean/src/Powers.lean	r2-low/src/Powers.lean	aa62eb1c415caf292a0db0992a5a664305ce8d67f00bb364b96c7d95ad8aafac	verbatim
+lean/src/Powers.lean	r3-sieve/src/Powers.lean	aa62eb1c415caf292a0db0992a5a664305ce8d67f00bb364b96c7d95ad8aafac	verbatim
+lean/src/Powers.lean	r4-signed/src/Powers.lean	aa62eb1c415caf292a0db0992a5a664305ce8d67f00bb364b96c7d95ad8aafac	verbatim
+lean/src/Powers.lean	r5-centered/src/Powers.lean	aa62eb1c415caf292a0db0992a5a664305ce8d67f00bb364b96c7d95ad8aafac	verbatim
+lean/src/Powers.lean	r6-joint/src/Powers.lean	aa62eb1c415caf292a0db0992a5a664305ce8d67f00bb364b96c7d95ad8aafac	verbatim
+lean/src/Powers.lean	r7-capped/src/Powers.lean	aa62eb1c415caf292a0db0992a5a664305ce8d67f00bb364b96c7d95ad8aafac	verbatim
+lean/src/Prefix.lean	r5-centered/src/Prefix.lean	991b6bce336d7de3531fbdaba23db631d848519ef3b4203e2a6e1ba59567f8cc	verbatim
+lean/src/Prefix.lean	r6-joint/src/Prefix.lean	991b6bce336d7de3531fbdaba23db631d848519ef3b4203e2a6e1ba59567f8cc	verbatim
+lean/src/Prefix.lean	r7-capped/src/Prefix.lean	991b6bce336d7de3531fbdaba23db631d848519ef3b4203e2a6e1ba59567f8cc	verbatim
+lean/src/PrimeCount.lean	r3-sieve/src/PrimeCount.lean	677ba1faca43e8842474f08ad198af52e1c53b7bef8f227cef196c8502bb8cdb	verbatim
+lean/src/PrimeCount.lean	r4-signed/src/PrimeCount.lean	677ba1faca43e8842474f08ad198af52e1c53b7bef8f227cef196c8502bb8cdb	verbatim
+lean/src/PrimeCount.lean	r5-centered/src/PrimeCount.lean	677ba1faca43e8842474f08ad198af52e1c53b7bef8f227cef196c8502bb8cdb	verbatim
+lean/src/PrimeCount.lean	r6-joint/src/PrimeCount.lean	677ba1faca43e8842474f08ad198af52e1c53b7bef8f227cef196c8502bb8cdb	verbatim
+lean/src/PrimeCount.lean	r7-capped/src/PrimeCount.lean	677ba1faca43e8842474f08ad198af52e1c53b7bef8f227cef196c8502bb8cdb	verbatim
+lean/src/Progression.lean	r5-centered/src/Progression.lean	383ae408e928de582063123132e4d419026a1d02bacac54dd7f447b217cc8020	verbatim
+lean/src/Progression.lean	r6-joint/src/Progression.lean	383ae408e928de582063123132e4d419026a1d02bacac54dd7f447b217cc8020	verbatim
+lean/src/Progression.lean	r7-capped/src/Progression.lean	383ae408e928de582063123132e4d419026a1d02bacac54dd7f447b217cc8020	verbatim
+lean/src/QuadraticSieve.lean	r3-sieve/src/QuadraticSieve.lean	fbdfef475f4d4ec2498440c409367140a8e0de3487e0e66888a6e52e03f7965c	verbatim
+lean/src/QuadraticSieve.lean	r4-signed/src/QuadraticSieve.lean	fbdfef475f4d4ec2498440c409367140a8e0de3487e0e66888a6e52e03f7965c	verbatim
+lean/src/QuadraticSieve.lean	r5-centered/src/QuadraticSieve.lean	fbdfef475f4d4ec2498440c409367140a8e0de3487e0e66888a6e52e03f7965c	verbatim
+lean/src/QuadraticSieve.lean	r6-joint/src/QuadraticSieve.lean	fbdfef475f4d4ec2498440c409367140a8e0de3487e0e66888a6e52e03f7965c	verbatim
+lean/src/QuadraticSieve.lean	r7-capped/src/QuadraticSieve.lean	fbdfef475f4d4ec2498440c409367140a8e0de3487e0e66888a6e52e03f7965c	verbatim
+lean/src/QuadraticWalk.lean	audit-high/clean/checks/QuadraticWalk.lean	8bb0363223b86b78ffca0026e7beeb161691c20c99fb6db6a129f703207167be	verbatim
+lean/src/QuadraticWalk.lean	r6-joint/src/QuadraticWalk.lean	8bb0363223b86b78ffca0026e7beeb161691c20c99fb6db6a129f703207167be	verbatim
+lean/src/Range50.lean	interior/checks/Range50.lean	c8d6c7bf40bc30109f0c2d145628c61981b63fef7a146167aa603297c0f66dd4	verbatim
+lean/src/Reach.lean	interior/checks/Reach.lean	d91632bafe6600c0306054eb53003e8cbce279e0a178caa6472d14722c1b6184	verbatim
+lean/src/Rectangles.lean	r4-signed/src/Rectangles.lean	ad790cb7a0fb0f652ef35e43cb1f062f5687b7486181b2718a2ae71dae1d8cde	verbatim
+lean/src/Rectangles.lean	r5-centered/src/Rectangles.lean	ad790cb7a0fb0f652ef35e43cb1f062f5687b7486181b2718a2ae71dae1d8cde	verbatim
+lean/src/Rectangles.lean	r6-joint/src/Rectangles.lean	ad790cb7a0fb0f652ef35e43cb1f062f5687b7486181b2718a2ae71dae1d8cde	verbatim
+lean/src/Rectangles.lean	r7-capped/src/Rectangles.lean	ad790cb7a0fb0f652ef35e43cb1f062f5687b7486181b2718a2ae71dae1d8cde	verbatim
+lean/src/Recurrence.lean	audit-high/clean/checks/Recurrence.lean	57658605665d615f7770816530afc13b86a1b860e9440f48cdd1c74df1d6b418	verbatim
+lean/src/Recurrence.lean	r6-joint/src/Recurrence.lean	57658605665d615f7770816530afc13b86a1b860e9440f48cdd1c74df1d6b418	verbatim
+lean/src/Reduction729.lean	r2-low/src/Reduction729.lean	d851792038ebc8977f200aa6f1f6503b8b337da4544e4a4e75ebd442aacb4d45	verbatim
+lean/src/Reduction729.lean	r3-sieve/src/Reduction729.lean	d851792038ebc8977f200aa6f1f6503b8b337da4544e4a4e75ebd442aacb4d45	verbatim
+lean/src/Reduction729.lean	r4-signed/src/Reduction729.lean	d851792038ebc8977f200aa6f1f6503b8b337da4544e4a4e75ebd442aacb4d45	verbatim
+lean/src/Reduction729.lean	r5-centered/src/Reduction729.lean	d851792038ebc8977f200aa6f1f6503b8b337da4544e4a4e75ebd442aacb4d45	verbatim
+lean/src/Reduction729.lean	r6-joint/src/Reduction729.lean	d851792038ebc8977f200aa6f1f6503b8b337da4544e4a4e75ebd442aacb4d45	verbatim
+lean/src/Reduction729.lean	r7-capped/src/Reduction729.lean	d851792038ebc8977f200aa6f1f6503b8b337da4544e4a4e75ebd442aacb4d45	verbatim
+lean/src/Reference.lean	r2-low/src/Reference.lean	f7ae71698791421d25719ce4224800ec9dff99fd1b8b233619f750c8338db226	verbatim
+lean/src/Reference.lean	r3-sieve/src/Reference.lean	f7ae71698791421d25719ce4224800ec9dff99fd1b8b233619f750c8338db226	verbatim
+lean/src/Reference.lean	r4-signed/src/Reference.lean	f7ae71698791421d25719ce4224800ec9dff99fd1b8b233619f750c8338db226	verbatim
+lean/src/Reference.lean	r5-centered/src/Reference.lean	f7ae71698791421d25719ce4224800ec9dff99fd1b8b233619f750c8338db226	verbatim
+lean/src/Reference.lean	r6-joint/src/Reference.lean	f7ae71698791421d25719ce4224800ec9dff99fd1b8b233619f750c8338db226	verbatim
+lean/src/Reference.lean	r7-capped/src/Reference.lean	f7ae71698791421d25719ce4224800ec9dff99fd1b8b233619f750c8338db226	verbatim
+lean/src/Remove.lean	interior/checks/Remove.lean	0c4a71a3980ea7682142de97191f57e318ddf8899fa467280438f90dd50bbe8c	verbatim
+lean/src/Reserve.lean	r2-low/src/Reserve.lean	8f38674c8cca5cfc748b36f06eb185f7d0be63e0c2ea76f5d6273c34262c4b82	verbatim
+lean/src/Reserve.lean	r3-sieve/src/Reserve.lean	8f38674c8cca5cfc748b36f06eb185f7d0be63e0c2ea76f5d6273c34262c4b82	verbatim
+lean/src/Reserve.lean	r4-signed/src/Reserve.lean	8f38674c8cca5cfc748b36f06eb185f7d0be63e0c2ea76f5d6273c34262c4b82	verbatim
+lean/src/Reserve.lean	r5-centered/src/Reserve.lean	8f38674c8cca5cfc748b36f06eb185f7d0be63e0c2ea76f5d6273c34262c4b82	verbatim
+lean/src/Reserve.lean	r6-joint/src/Reserve.lean	8f38674c8cca5cfc748b36f06eb185f7d0be63e0c2ea76f5d6273c34262c4b82	verbatim
+lean/src/Reserve.lean	r7-capped/src/Reserve.lean	8f38674c8cca5cfc748b36f06eb185f7d0be63e0c2ea76f5d6273c34262c4b82	verbatim
+lean/src/Residual.lean	interior/checks/Residual.lean	b793231cfc627f9875d6d3d83d6e1f8c3afacc093055b9dabfebeaaa4840c91d	verbatim
+lean/src/Residues.lean	audit-high/clean/checks/Residues.lean	db818dfb6ebb968c4084a0c98fd330a023c0c509eceb4a69803c749f84513222	verbatim
+lean/src/Residues.lean	r6-joint/src/Residues.lean	db818dfb6ebb968c4084a0c98fd330a023c0c509eceb4a69803c749f84513222	verbatim
+lean/src/Rough.lean	r2-low/src/Rough.lean	bb21bb144bb92e5c490b63dc3d3170ad6dbf7710d6ae9dd347d5f449048f03f2	verbatim
+lean/src/Rough.lean	r3-sieve/src/Rough.lean	bb21bb144bb92e5c490b63dc3d3170ad6dbf7710d6ae9dd347d5f449048f03f2	verbatim
+lean/src/Rough.lean	r4-signed/src/Rough.lean	bb21bb144bb92e5c490b63dc3d3170ad6dbf7710d6ae9dd347d5f449048f03f2	verbatim
+lean/src/Rough.lean	r5-centered/src/Rough.lean	bb21bb144bb92e5c490b63dc3d3170ad6dbf7710d6ae9dd347d5f449048f03f2	verbatim
+lean/src/Rough.lean	r6-joint/src/Rough.lean	bb21bb144bb92e5c490b63dc3d3170ad6dbf7710d6ae9dd347d5f449048f03f2	verbatim
+lean/src/Rough.lean	r7-capped/src/Rough.lean	bb21bb144bb92e5c490b63dc3d3170ad6dbf7710d6ae9dd347d5f449048f03f2	verbatim
+lean/src/RoughBound.lean	r3-sieve/src/RoughBound.lean	7abbbaa5039ebceaa62b315c8d0967b249f581053f3900cc85482a5ce40519e0	verbatim
+lean/src/RoughBound.lean	r4-signed/src/RoughBound.lean	7abbbaa5039ebceaa62b315c8d0967b249f581053f3900cc85482a5ce40519e0	verbatim
+lean/src/RoughBound.lean	r5-centered/src/RoughBound.lean	7abbbaa5039ebceaa62b315c8d0967b249f581053f3900cc85482a5ce40519e0	verbatim
+lean/src/RoughBound.lean	r6-joint/src/RoughBound.lean	7abbbaa5039ebceaa62b315c8d0967b249f581053f3900cc85482a5ce40519e0	verbatim
+lean/src/RoughBound.lean	r7-capped/src/RoughBound.lean	7abbbaa5039ebceaa62b315c8d0967b249f581053f3900cc85482a5ce40519e0	verbatim
+lean/src/RoughCount.lean	r3-sieve/src/RoughCount.lean	1a3bbc348ce133bb1dabde6260b395182f751ecbc56950030cbc1684e4fafa0c	verbatim
+lean/src/RoughCount.lean	r4-signed/src/RoughCount.lean	1a3bbc348ce133bb1dabde6260b395182f751ecbc56950030cbc1684e4fafa0c	verbatim
+lean/src/RoughCount.lean	r5-centered/src/RoughCount.lean	1a3bbc348ce133bb1dabde6260b395182f751ecbc56950030cbc1684e4fafa0c	verbatim
+lean/src/RoughCount.lean	r6-joint/src/RoughCount.lean	1a3bbc348ce133bb1dabde6260b395182f751ecbc56950030cbc1684e4fafa0c	verbatim
+lean/src/RoughCount.lean	r7-capped/src/RoughCount.lean	1a3bbc348ce133bb1dabde6260b395182f751ecbc56950030cbc1684e4fafa0c	verbatim
+lean/src/Sampling.lean	r4-signed/src/Sampling.lean	551accbc058a58ad35a16b4461eeb94dc8a7a164bcff2db8baf1f07c24776ec8	verbatim
+lean/src/Sampling.lean	r5-centered/src/Sampling.lean	551accbc058a58ad35a16b4461eeb94dc8a7a164bcff2db8baf1f07c24776ec8	verbatim
+lean/src/Sampling.lean	r6-joint/src/Sampling.lean	551accbc058a58ad35a16b4461eeb94dc8a7a164bcff2db8baf1f07c24776ec8	verbatim
+lean/src/Sampling.lean	r7-capped/src/Sampling.lean	551accbc058a58ad35a16b4461eeb94dc8a7a164bcff2db8baf1f07c24776ec8	verbatim
+lean/src/Shifted.lean	r6-joint/src/Shifted.lean	c480e1bac070ca3163cbf405703e3cac1ee590ce6f74a8d58453e1f5c1717673	verbatim
+lean/src/ShortCorrelation.lean	r6-joint/src/ShortCorrelation.lean	a08596e733f6cfb9a4e594f4be4b815c5568bd9481b10b59b016f1e4f7716dd6	verbatim
+lean/src/ShortCorrelation.lean	r7-capped/src/ShortCorrelation.lean	a08596e733f6cfb9a4e594f4be4b815c5568bd9481b10b59b016f1e4f7716dd6	verbatim
+lean/src/ShortDecay.lean	r6-joint/src/ShortDecay.lean	5a9dcfb5f02eeb1c2003817c9d1b6e2b6812d521f14c47a32c767a33a4c56b75	verbatim
+lean/src/ShortDecay.lean	r7-capped/src/ShortDecay.lean	5a9dcfb5f02eeb1c2003817c9d1b6e2b6812d521f14c47a32c767a33a4c56b75	verbatim
+lean/src/ShortHit.lean	r6-joint/src/ShortHit.lean	2beb2d2c03b284c3676db1dff6363b9b52ced089c4a6d624e4b64e0720967af8	verbatim
+lean/src/ShortHit.lean	r7-capped/src/ShortHit.lean	2beb2d2c03b284c3676db1dff6363b9b52ced089c4a6d624e4b64e0720967af8	verbatim
+lean/src/ShortSwitch.lean	r6-joint/src/ShortSwitch.lean	8375ceb060e921505b6748809fe74530824e61df013d70fa428d2593aaca55e6	verbatim
+lean/src/ShortSwitch.lean	r7-capped/src/ShortSwitch.lean	8375ceb060e921505b6748809fe74530824e61df013d70fa428d2593aaca55e6	verbatim
+lean/src/SieveCut.lean	r3-sieve/src/SieveCut.lean	06cb7ad9c826c3d9d4b91c26c142711728fc316dddc397a81841d2980f736993	verbatim
+lean/src/SieveCut.lean	r4-signed/src/SieveCut.lean	06cb7ad9c826c3d9d4b91c26c142711728fc316dddc397a81841d2980f736993	verbatim
+lean/src/SieveCut.lean	r5-centered/src/SieveCut.lean	06cb7ad9c826c3d9d4b91c26c142711728fc316dddc397a81841d2980f736993	verbatim
+lean/src/SieveCut.lean	r6-joint/src/SieveCut.lean	06cb7ad9c826c3d9d4b91c26c142711728fc316dddc397a81841d2980f736993	verbatim
+lean/src/SieveCut.lean	r7-capped/src/SieveCut.lean	06cb7ad9c826c3d9d4b91c26c142711728fc316dddc397a81841d2980f736993	verbatim
+lean/src/SieveMass.lean	r3-sieve/src/SieveMass.lean	51d72376f3d3724dac5deffa544bfda9f384a9a18a923a9b635dd6a58b086896	verbatim
+lean/src/SieveMass.lean	r4-signed/src/SieveMass.lean	51d72376f3d3724dac5deffa544bfda9f384a9a18a923a9b635dd6a58b086896	verbatim
+lean/src/SieveMass.lean	r5-centered/src/SieveMass.lean	51d72376f3d3724dac5deffa544bfda9f384a9a18a923a9b635dd6a58b086896	verbatim
+lean/src/SieveMass.lean	r6-joint/src/SieveMass.lean	51d72376f3d3724dac5deffa544bfda9f384a9a18a923a9b635dd6a58b086896	verbatim
+lean/src/SieveMass.lean	r7-capped/src/SieveMass.lean	51d72376f3d3724dac5deffa544bfda9f384a9a18a923a9b635dd6a58b086896	verbatim
+lean/src/SignedDeterminant.lean	r5-centered/src/SignedDeterminant.lean	dd9d897e40ef6e2c1fc5e0910da097f0566de7d5de15a533a1f80a7348717d35	verbatim
+lean/src/SignedDeterminant.lean	r6-joint/src/SignedDeterminant.lean	dd9d897e40ef6e2c1fc5e0910da097f0566de7d5de15a533a1f80a7348717d35	verbatim
+lean/src/SignedDeterminant.lean	r7-capped/src/SignedDeterminant.lean	dd9d897e40ef6e2c1fc5e0910da097f0566de7d5de15a533a1f80a7348717d35	verbatim
+lean/src/SignedMean.lean	r4-signed/src/SignedMean.lean	9eb24ff370071c69f67a3d28fa65bd1d0615fca363fad12e9c8057c93a16603b	verbatim
+lean/src/SignedMean.lean	r5-centered/src/SignedMean.lean	9eb24ff370071c69f67a3d28fa65bd1d0615fca363fad12e9c8057c93a16603b	verbatim
+lean/src/SignedMean.lean	r6-joint/src/SignedMean.lean	9eb24ff370071c69f67a3d28fa65bd1d0615fca363fad12e9c8057c93a16603b	verbatim
+lean/src/SignedMean.lean	r7-capped/src/SignedMean.lean	9eb24ff370071c69f67a3d28fa65bd1d0615fca363fad12e9c8057c93a16603b	verbatim
+lean/src/SingleMark.lean	r7-capped/src/SingleMark.lean	943edaab78a667f9c40ecef94584b477d2aa34ce207be1c1fb31edb01217058b	verbatim
+lean/src/Space.lean	r1-det/src/Space.lean	592a3aeef06bb49a87893929874977dca5146ad0ffb9369fdcb88044ece4cf75	verbatim
+lean/src/Space.lean	r2-low/src/Space.lean	592a3aeef06bb49a87893929874977dca5146ad0ffb9369fdcb88044ece4cf75	verbatim
+lean/src/Space.lean	r3-sieve/src/Space.lean	592a3aeef06bb49a87893929874977dca5146ad0ffb9369fdcb88044ece4cf75	verbatim
+lean/src/Space.lean	r4-signed/src/Space.lean	592a3aeef06bb49a87893929874977dca5146ad0ffb9369fdcb88044ece4cf75	verbatim
+lean/src/Space.lean	r5-centered/src/Space.lean	592a3aeef06bb49a87893929874977dca5146ad0ffb9369fdcb88044ece4cf75	verbatim
+lean/src/Space.lean	r6-joint/src/Space.lean	592a3aeef06bb49a87893929874977dca5146ad0ffb9369fdcb88044ece4cf75	verbatim
+lean/src/Space.lean	r7-capped/src/Space.lean	592a3aeef06bb49a87893929874977dca5146ad0ffb9369fdcb88044ece4cf75	verbatim
+lean/src/SquareCover.lean	r5-centered/src/SquareCover.lean	25bb39474f231c4435cf31beb0f43c29852511a349cb071ee8768ff2f5f39f72	verbatim
+lean/src/SquareCover.lean	r6-joint/src/SquareCover.lean	25bb39474f231c4435cf31beb0f43c29852511a349cb071ee8768ff2f5f39f72	verbatim
+lean/src/SquareCover.lean	r7-capped/src/SquareCover.lean	25bb39474f231c4435cf31beb0f43c29852511a349cb071ee8768ff2f5f39f72	verbatim
+lean/src/SquareRemoval.lean	r5-centered/src/SquareRemoval.lean	66a23594d73776f9d58159849494b2d8982236b022280341b2217dd1216506a5	verbatim
+lean/src/SquareRemoval.lean	r6-joint/src/SquareRemoval.lean	66a23594d73776f9d58159849494b2d8982236b022280341b2217dd1216506a5	verbatim
+lean/src/SquareRemoval.lean	r7-capped/src/SquareRemoval.lean	66a23594d73776f9d58159849494b2d8982236b022280341b2217dd1216506a5	verbatim
+lean/src/StrictCap.lean	r7-capped/src/StrictCap.lean	37829bd8f699ec698af018c21c94306fa2e65a6bf5c4c25373aefdcb473dd0c0	verbatim
+lean/src/Strip.lean	r3-sieve/src/Strip.lean	afb223dbe0d6cb4875356a0183cae55d0002cce0bee165835bee7638741e1f76	verbatim
+lean/src/Strip.lean	r4-signed/src/Strip.lean	afb223dbe0d6cb4875356a0183cae55d0002cce0bee165835bee7638741e1f76	verbatim
+lean/src/Strip.lean	r5-centered/src/Strip.lean	afb223dbe0d6cb4875356a0183cae55d0002cce0bee165835bee7638741e1f76	verbatim
+lean/src/Strip.lean	r6-joint/src/Strip.lean	afb223dbe0d6cb4875356a0183cae55d0002cce0bee165835bee7638741e1f76	verbatim
+lean/src/Strip.lean	r7-capped/src/Strip.lean	afb223dbe0d6cb4875356a0183cae55d0002cce0bee165835bee7638741e1f76	verbatim
+lean/src/TailEstimate.lean	r7-capped/src/TailEstimate.lean	e6ab9cc29cadab0677629e5b1e4c3921f5d47dfa90cf4108b738bdd5620d3012	verbatim
+lean/src/TailRow.lean	r7-capped/src/TailRow.lean	ac8242f03bc839f66cb3908f14cb0cf56fd8ac8344161648b8bfefd3610f254d	verbatim
+lean/src/TailSplit.lean	r7-capped/src/TailSplit.lean	8ee89aa810b04d8bd30ab9b8473658408a9032c9b1fd0519b45c8745db0730b7	verbatim
+lean/src/Translate.lean	interior/checks/Translate.lean	8e732909cc913e2bd71cb8bbf3da8e8d494134550bd57c35e9c2b477451b3a2c	verbatim
+lean/src/Translate.lean	refine/checks/Translate.lean	8e732909cc913e2bd71cb8bbf3da8e8d494134550bd57c35e9c2b477451b3a2c	verbatim
+lean/src/Uniform.lean	uniform/checks/Uniform.lean	ac0b879959479a6fc09bd3548c489a8e1c9092b9d20c3c9654140ca937bbd1ac	verbatim
+lean/src/Window.lean	r1-det/src/Window.lean	1f6e75623b7510520b1bec4cb0b44beb1f8217306d7d5f8009c0c3c5dcf63f5f	verbatim
+lean/src/Window.lean	r2-low/src/Window.lean	1f6e75623b7510520b1bec4cb0b44beb1f8217306d7d5f8009c0c3c5dcf63f5f	verbatim
+lean/src/Window.lean	r3-sieve/src/Window.lean	1f6e75623b7510520b1bec4cb0b44beb1f8217306d7d5f8009c0c3c5dcf63f5f	verbatim
+lean/src/Window.lean	r4-signed/src/Window.lean	1f6e75623b7510520b1bec4cb0b44beb1f8217306d7d5f8009c0c3c5dcf63f5f	verbatim
+lean/src/Window.lean	r5-centered/src/Window.lean	1f6e75623b7510520b1bec4cb0b44beb1f8217306d7d5f8009c0c3c5dcf63f5f	verbatim
+lean/src/Window.lean	r6-joint/src/Window.lean	1f6e75623b7510520b1bec4cb0b44beb1f8217306d7d5f8009c0c3c5dcf63f5f	verbatim
+lean/src/Window.lean	r7-capped/src/Window.lean	1f6e75623b7510520b1bec4cb0b44beb1f8217306d7d5f8009c0c3c5dcf63f5f	verbatim
+notes/audit-and-budget.md	full-gap-one-signed-denominators-v1-2026-12-16/audit-and-budget.md	a4a252085b526918655ca3e88d057e7df0b4e6727da372d51c14df40a06a399a	notice,links,whitespace; omit L91-98; edit L99
+notes/balanced.md	full-gap-one-balanced-factors-v1-2026-12-16/balanced.md	9f09aa5705e214553e089c5d8c124016ed643cf425266641afe1c235f97e371d	notice,links,whitespace; omit L248 313-322; edit L45,91,267,270
+notes/conditional.md	full-gap-one-conditional-divisors-v1-2026-12-16/conditional.md	c97f3efa4d88a9a34fa9b8b6cbc1a143e0f9e021718970b6f7da88aeb5fb9e21	notice,links,whitespace; omit L188-200; edit L39,147,161
+notes/dispersion.md	full-gap-one-signed-dispersion-v1-2026-12-16/dispersion.md	c7c58af420ee990e88cd1306354e8d72216812d3035b3e6cb2e70ca18d47c1db	notice,links,whitespace; omit L133 237-246; edit L59,202
+notes/frozen-base.md	full-gap-one-rough-transfer-v1-2026-12-16/frozen-base.md	1e3061752abe2a8d83f1203ed3cb853f387b9109429ffa279004fc3fed7039c7	notice,links,whitespace
+notes/frozen-base.md	full-gap-one-smooth-divisors-2026-12-16/research-note.md	1e3061752abe2a8d83f1203ed3cb853f387b9109429ffa279004fc3fed7039c7	notice,links,whitespace
+notes/inverse-averages.md	full-gap-one-inverse-averages-2026-12-16/inverse-averages.md	2429d700d17dd08d1f0883365e92a51584cd9d6f6a930b7c9afeed2059a405be	notice,links,whitespace
+notes/inverse-averages.md	full-gap-one-signed-denominators-v1-2026-12-16/inverse-averages.md	2429d700d17dd08d1f0883365e92a51584cd9d6f6a930b7c9afeed2059a405be	notice,links,whitespace
+notes/joint.md	full-gap-one-joint-inverses-v1-2026-12-16/joint.md	ae14972857447e504f683b8df1b30ec48a8bc3e774260bf8595c78e013e9c662	notice,links,whitespace; omit L176-180; edit L175
+notes/paired.md	full-gap-one-paired-rough-balancing-v1-2026-12-16/paired.md	a1697b80e6877d7081270be5d4cc1ae625ed3b134f1eafeeef16a5b37e219a37	notice,links,whitespace; omit L137-143
+notes/regrouping.md	full-gap-one-regrouping-v1-2026-12-16/regrouping.md	fb5c5ddb8f70cb3dd1857895a58692125280021caf593a3565556d7921a14491	notice,links,whitespace; omit L132-136; edit L117
+notes/signed-denominators.md	full-gap-one-signed-denominators-v1-2026-12-16/signed-denominators.md	4f2fa3455d49a68f004437e4043e9443b20e3f2e58a74c945f04b01c9e9d1991	notice,links,whitespace; edit L39
+notes/transfer.md	full-gap-one-rough-transfer-v1-2026-12-16/transfer.md	8a730553e0a6f5dee288e29b8aa1b27dbfa1152132cece1c72809f96e1786804	notice,links,whitespace; edit L159
+notes/transition.md	full-gap-one-adaptive-transition-v1-2026-12-16/transition.md	1ec85c89ede390acd74935993b9b115b6ef3e285e03cfadb1331b8eff0941f7a	notice,links,whitespace; omit L161-164; edit L7,159
+notes/triples.md	full-gap-one-capped-triples-v1-2026-12-16/triples.md	59fa30616e270626151638b1668da31c06fff9de2d2bd980f147614d8de32209	notice,links,whitespace; omit L172-177; edit L73,170
+reviews/balanced.md	independent-balanced-audit-20261216T210748Z/review.md	e6b4db8cb666f4124f1e29d8c53c5dd4870e2a2d379015021772c2f02b6221aa	notice,links,whitespace
+reviews/centered.md	independent-gap-one-audit-20261216T203038Z/centered-correlation/note.md	2794a8da936c9b489c8a08b80376b2d9c4f1ba7b927e813ef5affa5faba7d1dc	notice,links,whitespace; edit L136
+reviews/conditional.md	independent-conditional-audit-20261216T211802Z/review.md	d4158d71701132c732b2cb6e0c90f4f855ecb837035d7755991800b4492a23b2	notice,links,whitespace; edit L3,44,56
+reviews/dispersion.md	independent-gap-one-audit-20261216T203038Z/dispersion-capture-20261216T205511Z/review.md	3283812ebafe162b42e84b364c39d25d192dc82da88ffdbcff8cb3004b0d12c5	notice,links,whitespace; omit L5-8; edit L32
+reviews/fourier-bin.md	independent-gap-one-audit-20261216T203038Z/fourier-bin-obstruction/note.md	b9a30332aaa935668c67c547635b1b0f332803648db506440b35e7b27b1ea3b0	notice,links,whitespace; edit L27
+reviews/joint-extensions.md	independent-joint-audit-20261216T212558Z/extensions.md	b9d05be538af06e04d7330fe85c193545ffead49dadf1ab8d4f596301c9006b0	notice,links,whitespace
+reviews/joint.md	independent-joint-audit-20261216T212558Z/review.md	70afc8eae0d03514f68e571e6448d7c9e3ac6f4f34178eea38a224d39a00704f	notice,links,whitespace; edit L146
+reviews/logarithmic-gcd.md	independent-gap-one-audit-20261216T203038Z/logarithmic-gcd/note.md	cbc82e701b1f59cbd10769f1a70d69e94714491550c7657bd4fcbd9b3935526c	notice,links,whitespace
+reviews/logarithmic-window.md	independent-conditional-audit-20261216T211802Z/logarithmic-window.md	52e9820ba8739ebb8844b4a88ac27b6f0dba4b6d2e8effcf6c98679417a0c4ea	notice,links,whitespace
+reviews/paired-UNVERIFIED.md	independent-paired-audit-20261216T213502Z/extension.md	8615d1607cc323fcc1aa49721796f8d23e3dd7d4853dd3f8d5ba371b5a50e954	notice,links,whitespace
+reviews/paired-partial.md	independent-paired-audit-20261216T213502Z/review.md	41656dee6baf719c800e3d9940b7409a2121ea8c97a91d751c3953780f7f1323	notice,links,whitespace; omit L5; edit L3,11
+reviews/projection.md	independent-gap-one-audit-20261216T203038Z/transfer-v1/projection.md	9d5902e6ff5631f5b4e4a83d50016a2f882d61979406beb9c71771ac648a6894	notice,links,whitespace
+reviews/reduced-denominator.md	independent-gap-one-audit-20261216T203038Z/reduced-denominator-lemma/note.md	0d9709c78df44a6575a5625ff80fe62a6e2c0df9e526d415c9aeae46518c8ea0	notice,links,whitespace; edit L65,93
+reviews/residual.md	independent-gap-one-audit-20261216T203038Z/residual-correlation/note.md	99621df25a4cb6339617952946401a8900b83d361cfd614574475d50e27064f1	notice,links,whitespace
+reviews/signed-audit.md	independent-gap-one-audit-20261216T203038Z/signed-audit.md	f1eac7e7aae41f1e46f250c2fb873966b110ab465cfd12c9aef58016a9a8d7cc	notice,links,whitespace; edit L3
+reviews/signed-remainder.md	independent-gap-one-audit-20261216T203038Z/signed-remainder.md	87bb96a847954897d7731105b9bd7814e4797c1e4aa74382e4079245551b0897	notice,links,whitespace; edit L26
+reviews/signed.md	independent-gap-one-audit-20261216T203038Z/signed-v1-20261216T204529Z/review.md	939b62728418ae22933b4155e7c91551dd255fac362693848ca4d73a26ec1795	notice,links,whitespace; omit L5-10
+reviews/smooth-and-inverse.md	independent-gap-one-audit-20261216T203038Z/audit.md	80f855bf255f84cf35710570a07aec9b6235033c4ed9328bcd286e62633bfd7d	notice,links,whitespace; omit L5-15
+reviews/transfer.md	independent-gap-one-audit-20261216T203038Z/transfer-v1/review.md	50ee9ca5baf68209a6ea46b440aba46372a462df4e672f6b5e9dce2d1b85dc20	notice,links,whitespace; omit L7
+reviews/two-marks.md	independent-balanced-audit-20261216T210748Z/conditional.md	1c1b2296281cc3e867a1fa7385bc6cbe13b43a25f4b61372ae2077658a24313f	notice,links,whitespace; edit L58

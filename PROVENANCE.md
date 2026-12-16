@@ -1,5 +1,15 @@
 # Snapshot provenance and reproduction
 
+## Full monic problem · 16 December 2026
+
+The base is the 48-file release on `main`, commit `1fda66e5b1fcbf70f5aa703116852f71e5eb8797`, tree `2fb1630e5f8686488e2e2d1e5d7540918d5467d9`. The update adds [full-gap/](full-gap/README.md), extends the two root guides and replaces the checksum list. The original manuscripts, code, pins, trace and Git text settings are unchanged. The [file list](full-gap/FILES.txt) is the complete change from that commit. [SHA256SUMS](SHA256SUMS) covers the entire resulting checkout except itself.
+
+The [revision fingerprints](full-gap/REVISIONS.tsv) identify seven frozen Lean trees. The [source ledger](full-gap/SOURCES.tsv) identifies imported files, shared sources and editorial transformations. See [checks and provenance](full-gap/CHECKS.md) for exact build profiles, dependency requirements, audit boundaries and exclusions. The formal reductions preserve open limit statements. Informal estimates depend on the cited mathematics. In particular the proposed final regrouping has no independent verification. No peer review or novelty claim is implied.
+
+## Original 48-file release
+
+The counts and build instructions below describe the original thin-family project and separate general note.
+
 The [README](README.md) gives the theorem and links to the three manuscripts. [SHA256SUMS](SHA256SUMS) lists every distributed file except itself, with paths relative to this directory. The 42 research and build inputs retain their original basenames and file bytes. The README, this document, the checksum list, Git configuration files for text and exclusions, and [build driver](lean/build.py) were prepared for this snapshot.
 
 ## Manuscript identities
