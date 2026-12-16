@@ -1,0 +1,2 @@
+# Keep the text bytes identified by SHA256SUMS on checkout.
+* text eol=lf

@@ -1,0 +1,28 @@
+# Local build output and dependency trees
+lean/.build-*/
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+__pycache__/
+*.py[cod]
+mathlib/
+toolchain/
+downloads/
+build/
+verified/
+logs/
+
+# Local configuration and editor files
+.DS_Store
+._*
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.zip
+*.tar.*
+.vscode/
+.idea/

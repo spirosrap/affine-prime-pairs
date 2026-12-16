@@ -1,0 +1,59 @@
+[
+  {
+    "url": "https://codeload.github.com/leanprover-community/plausible/tar.gz/dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+    "file": "downloads/plausible.tar.gz",
+    "sha256": "54ab9e6fe721d4141ed46a903df14145bb7533f44483426fb9de4adc5d789e68"
+  },
+  {
+    "url": "https://codeload.github.com/leanprover-community/LeanSearchClient/tar.gz/99657ad92e23804e279f77ea6dbdeebaa1317b98",
+    "file": "downloads/LeanSearchClient.tar.gz",
+    "sha256": "5b97f91773b2945fd4c43f8ca0c6b32754c5816667f8ec178c71147db020d301"
+  },
+  {
+    "url": "https://codeload.github.com/leanprover-community/import-graph/tar.gz/d768126816be17600904726ca7976b185786e6b9",
+    "file": "downloads/importGraph.tar.gz",
+    "sha256": "b216ff5172958eb6497b28c441669828defa3c79dec9cd09b7768773dfc97e3c"
+  },
+  {
+    "url": "https://codeload.github.com/leanprover-community/ProofWidgets4/tar.gz/556caed0eadb7901e068131d1be208dd907d07a2",
+    "file": "downloads/proofwidgets.tar.gz",
+    "sha256": "6fd87d355d3cfb0d0987e81fe3204d46e9be0447c29a9aa81205230116de4189"
+  },
+  {
+    "url": "https://codeload.github.com/leanprover-community/aesop/tar.gz/725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+    "file": "downloads/aesop.tar.gz",
+    "sha256": "97bebc7ed44a940534247ff10aac5dfb18cd90c7ef56bf9c7a4568e6958e51eb"
+  },
+  {
+    "url": "https://codeload.github.com/leanprover-community/quote4/tar.gz/dea6a3361fa36d5a13f87333dc506ada582e025c",
+    "file": "downloads/Qq.tar.gz",
+    "sha256": "a089b7f4ec6faed6015fabdb3531b4a321d3b67c6b3535ed7144366109d52cae"
+  },
+  {
+    "url": "https://codeload.github.com/leanprover-community/batteries/tar.gz/8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+    "file": "downloads/batteries.tar.gz",
+    "sha256": "6ac1b77ec2ad35e5f3f28486082ca3406a4048cd42c18a1ea5508ce102e09b4e"
+  },
+  {
+    "url": "https://codeload.github.com/leanprover/lean4-cli/tar.gz/91c18fa62838ad0ab7384c03c9684d99d306e1da",
+    "file": "downloads/Cli.tar.gz",
+    "sha256": "465f91b6825022c9242fb3bf0b8f80394e6396109e442423534027610a6aaedd"
+  },
+  {
+    "url": "https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-darwin_aarch64.tar.zst",
+    "file": "downloads/lean.tar.zst",
+    "releaseDigest": "sha256:17ee554702c199fc03f37b1c3708245671c93f5d932dcff55a03fa6cdb5e5adf",
+    "sha256": "17ee554702c199fc03f37b1c3708245671c93f5d932dcff55a03fa6cdb5e5adf"
+  },
+  {
+    "url": "https://github.com/digama0/leangz/releases/download/v0.1.15/leantar-v0.1.15-aarch64-apple-darwin.tar.gz",
+    "file": "downloads/leantar.tar.gz",
+    "releaseDigest": null,
+    "sha256": "f1ec1af48c1748b6068a4e03be99478ba3acd4abb5f5bca0cce0f42e1cbb4c01"
+  },
+  {
+    "url": "https://codeload.github.com/leanprover-community/mathlib4/tar.gz/f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "file": "downloads/mathlib.tar.gz",
+    "sha256": "58274ab9ab85211e49cfa88eb84f17dee5e2d62623893549eef076ef9472103d"
+  }
+]
