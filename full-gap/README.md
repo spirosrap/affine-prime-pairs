@@ -4,6 +4,8 @@
 
 [Build and test these results](CHECKS.md) · [Frozen versions](REVISIONS.tsv) · [Sources and changes](SOURCES.tsv) · [Update paths](FILES.txt)
 
+**17 December follow-up:** [Fourier and determinant working note](notes/fourier-and-determinant-2026-12-17.md). The note records a low-frequency reduction, a limitation of determinant completion, and a proposed conditional estimate for pairs hitting many prime-degree segments. The full asymptotic remains open.
+
 ## What would settle the question
 
 Set $q=729$. Let $M_n$ contain all monics of degree $n$ in $\mathbb F_q[T]$. Count each $P\in M_n$ once when $P$ and $P+1$ are irreducible. Write this count as $N_n$. For monic irreducibles $\pi$ put
