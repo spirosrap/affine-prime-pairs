@@ -7,13 +7,13 @@
 
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
-The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. It has not been independently reviewed by a human or formalized in Lean. No novelty or priority is claimed. This draft does not settle $q=729$. See the [review checklist](manuscripts/f6561/README.md).
+The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. **Status: not independently verified; novelty has not been established.** It has not been formalized in Lean. The full asymptotic at $q=729$ remains open. See the [review checklist](manuscripts/f6561/README.md).
 
 ## Fixed gaps in quadratic compositions over $\mathbb F_{729}$
 
 For **each nonzero constant gap** $h$ in $\mathbb F_{729}$, a positive limiting fraction of the distinct compositions of $k$ monic quadratics give an irreducible pair $F,F+h$. One can even prescribe an outer prefix that works for six output shifts at once, whatever comes after it. The formal statements and proofs for this field were checked in Lean 4.
 
-**Scope.** At degree $n=2^k$ this family contains $729^{k+1}$ of the $729^n$ monic polynomials. Its share tends to zero. **Neither manuscript proves an asymptotic count of all monic $P$ of degree $n$ for which $P$ and $P+1$ are irreducible.** The separate general odd-field note is **UNVERIFIED**. This is a research snapshot dated 16 December 2026. No peer review, novelty or priority is claimed.
+**Scope.** At degree $n=2^k$ this family contains $729^{k+1}$ of the $729^n$ monic polynomials. Its share tends to zero. **Neither of the existing F729 manuscripts proves an asymptotic count of all monic $P$ of degree $n$ for which $P$ and $P+1$ are irreducible.** The separate general odd-field note is **UNVERIFIED**. This is a research snapshot dated 16 December 2026. No peer review, novelty or priority is claimed.
 
 | Start here | What it covers |
 | --- | --- |

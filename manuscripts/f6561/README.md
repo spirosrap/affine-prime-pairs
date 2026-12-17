@@ -1,6 +1,6 @@
 # Review request: shift one over F₆₅₆₁
 
-The [exact review draft](shift-one-review-draft.md) treats monic irreducible pairs of degree d with constant shift 1. It uses three analytic estimates as inputs. It does not use the earlier differencing argument, the Lean reciprocal-Möbius bound, or the F₇₂₉ composition results. The journal versions and novelty are unverified.
+The [exact review draft](shift-one-review-draft.md) treats monic irreducible pairs of degree d with constant shift 1. It uses three analytic estimates as inputs. It does not use the earlier differencing argument, the Lean reciprocal-Möbius bound, or the F₇₂₉ composition results. The deduction has not been independently verified by a human, the journal versions have not been checked, and novelty has not been established.
 
 For review, please check:
 
