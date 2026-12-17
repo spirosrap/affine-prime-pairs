@@ -5,6 +5,10 @@
 - [Full monic problem and current obstruction](full-gap/README.md) · [Offline builds and boundary tests](full-gap/CHECKS.md) · [Source records](full-gap/SOURCES.tsv)
 - [Original release](PROVENANCE.md) · [Update file list](full-gap/FILES.txt) · [Whole-tree checksums](SHA256SUMS)
 
+## Separate analytic review draft over $\mathbb F_{6561}$
+
+The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. It has not been independently reviewed by a human or formalized in Lean. No novelty or priority is claimed. This draft does not settle $q=729$. See the [review checklist](manuscripts/f6561/README.md).
+
 ## Fixed gaps in quadratic compositions over $\mathbb F_{729}$
 
 For **each nonzero constant gap** $h$ in $\mathbb F_{729}$, a positive limiting fraction of the distinct compositions of $k$ monic quadratics give an irreducible pair $F,F+h$. One can even prescribe an outer prefix that works for six output shifts at once, whatever comes after it. The formal statements and proofs for this field were checked in Lean 4.
