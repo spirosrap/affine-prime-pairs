@@ -8,6 +8,8 @@
 
 **17 December · Full-count reduction:** The [half-degree working calculation](notes/half-degree-2026-12-17/q729-half-degree-mixed.md) writes $\Lambda=K-H$ for all positive-degree monics, including prime powers. The $K\times K$ term gives the singular series; both mixed terms are $O(d\,2^{-d/2})$. Separate AI-assisted audits check the [mixed bound](notes/half-degree-2026-12-17/q729-mixed-term-independent-audit.md) and [three high-degree exclusions](notes/half-degree-2026-12-17/q729-HH-region-independent-audit.md) from the cited estimates. The remaining signed $H\times H$ sum is over $\min(a,b)>0.60d$, $\min(a,b)>0.825\max(a,b)$ and $a+b<1.575d$. In particular, it still includes $a=b=0.70d$. Its vanishing is unproved. This calculation is not formalized in Lean, and no novelty or peer review is claimed.
 
+**18 December follow-up:** [Centered distinct-prime correlation](notes/centered-prime-pairs-2026-12-18.md). A fixed-slope four-shift input removes the whole inverse-class mean in one rank-zero block. The centered correlation with growing slopes remains open.
+
 ## What would settle the question
 
 Set $q=729$. Let $M_n$ contain all monics of degree $n$ in $\mathbb F_q[T]$. Count each $P\in M_n$ once when $P$ and $P+1$ are irreducible. Write this count as $N_n$. For monic irreducibles $\pi$ put
