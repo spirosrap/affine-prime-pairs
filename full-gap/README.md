@@ -10,6 +10,8 @@
 
 **18 December follow-up:** [Centered distinct-prime correlation](notes/centered-prime-pairs-2026-12-18.md). A fixed-slope four-shift input removes the whole inverse-class mean in one rank-zero block. The centered correlation with growing slopes remains open.
 
+**19 December follow-up:** [Ambient Fourier bands for the two-Möbius branch](notes/ambient-fourier-bands-2026-12-19.md). An AI-assisted working estimate covers denominators through degree $0.45n$ in the test cell and gives a uniform degree box for the upper band. The remaining frequencies and the full asymptotic are open.
+
 ## What would settle the question
 
 Set $q=729$. Let $M_n$ contain all monics of degree $n$ in $\mathbb F_q[T]$. Count each $P\in M_n$ once when $P$ and $P+1$ are irreducible. Write this count as $N_n$. For monic irreducibles $\pi$ put
