@@ -12,6 +12,8 @@
 
 **19 December follow-up:** [Ambient Fourier bands for the two-Möbius branch](notes/ambient-fourier-bands-2026-12-19.md). An AI-assisted working estimate covers denominators through degree $0.45n$ in the test cell and gives a uniform degree box for the upper band. The remaining frequencies and the full asymptotic are open.
 
+**19 December · Joint-averaging follow-up:** [Fourth-moment estimate](notes/joint-moment-2026-12-19.md). The broader uniform range comes from averaging the product of the two character sums, with endpoint checks for the conductor bounds.
+
 ## What would settle the question
 
 Set $q=729$. Let $M_n$ contain all monics of degree $n$ in $\mathbb F_q[T]$. Count each $P\in M_n$ once when $P$ and $P+1$ are irreducible. Write this count as $N_n$. For monic irreducibles $\pi$ put

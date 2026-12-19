@@ -191,6 +191,7 @@ A	full-gap/notes/conditional.md
 A	full-gap/notes/dispersion.md
 A	full-gap/notes/frozen-base.md
 A	full-gap/notes/inverse-averages.md
+A	full-gap/notes/joint-moment-2026-12-19.md
 A	full-gap/notes/joint.md
 A	full-gap/notes/paired.md
 A	full-gap/notes/regrouping.md

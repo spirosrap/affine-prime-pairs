@@ -5,7 +5,7 @@
 - [Full monic problem and current obstruction](full-gap/README.md) · [Offline builds and boundary tests](full-gap/CHECKS.md) · [Source records](full-gap/SOURCES.tsv)
 - [Original release](PROVENANCE.md) · [Update file list](full-gap/FILES.txt) · [Whole-tree checksums](SHA256SUMS)
 
-**19 December update:** In one difficult degree cell, the signed Fourier contribution from denominators of degree up to $0.45n$ is exponentially small in the [working estimate](full-gap/notes/ambient-fourier-bands-2026-12-19.md). The higher-denominator terms and the full gap-one asymptotic over $\mathbb F_{729}$ remain open. The note has not been independently reviewed or formalized in Lean.
+**19 December update:** A [joint-averaging working estimate](full-gap/notes/joint-moment-2026-12-19.md) makes the signed Fourier contribution from denominators of degree up to $0.45n$ exponentially small in the two-Möbius branch when both short factors have degrees between $0.14n$ and $0.50n$. The higher-frequency remainder and the full gap-one asymptotic over $\mathbb F_{729}$ remain open. The calculation is not independently reviewed or formalized in Lean.
 
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
