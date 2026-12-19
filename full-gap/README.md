@@ -14,6 +14,8 @@
 
 **19 December · Joint-averaging follow-up:** [Fourth-moment estimate](notes/joint-moment-2026-12-19.md). The broader uniform range comes from averaging the product of the two character sums, with endpoint checks for the conductor bounds.
 
+**19 December · Two-tail diagnostic:** [Centered signed correlation](notes/two-tail-diagnostic-2026-12-19.md). The single-tail bound saves in the first omitted both-cap case; the two tails reduce to an unproved prime-divisor-weighted Möbius contrast. This does not enlarge the published band.
+
 ## What would settle the question
 
 Set $q=729$. Let $M_n$ contain all monics of degree $n$ in $\mathbb F_q[T]$. Count each $P\in M_n$ once when $P$ and $P+1$ are irreducible. Write this count as $N_n$. For monic irreducibles $\pi$ put

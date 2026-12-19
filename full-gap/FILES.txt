@@ -199,6 +199,7 @@ A	full-gap/notes/signed-denominators.md
 A	full-gap/notes/transfer.md
 A	full-gap/notes/transition.md
 A	full-gap/notes/triples.md
+A	full-gap/notes/two-tail-diagnostic-2026-12-19.md
 A	full-gap/reviews/balanced.md
 A	full-gap/reviews/centered.md
 A	full-gap/reviews/conditional.md
