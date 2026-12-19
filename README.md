@@ -5,6 +5,8 @@
 - [Full monic problem and current obstruction](full-gap/README.md) · [Offline builds and boundary tests](full-gap/CHECKS.md) · [Source records](full-gap/SOURCES.tsv)
 - [Original release](PROVENANCE.md) · [Update file list](full-gap/FILES.txt) · [Whole-tree checksums](SHA256SUMS)
 
+**19 December update:** In one difficult degree cell, the signed Fourier contribution from denominators of degree up to $0.45n$ is exponentially small in the [working estimate](full-gap/notes/ambient-fourier-bands-2026-12-19.md). The higher-denominator terms and the full gap-one asymptotic over $\mathbb F_{729}$ remain open. The note has not been independently reviewed or formalized in Lean.
+
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
 The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. **Status: not independently verified; novelty has not been established.** It has not been formalized in Lean. The full asymptotic at $q=729$ remains open. See the [review checklist](manuscripts/f6561/README.md).
