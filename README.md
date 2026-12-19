@@ -7,6 +7,8 @@
 
 **19 December update:** A [joint-averaging working estimate](full-gap/notes/joint-moment-2026-12-19.md) makes the signed Fourier contribution from denominators of degree up to $0.45n$ exponentially small in the two-Möbius branch when both short factors have degrees between $0.14n$ and $0.50n$. The higher-frequency remainder and the full gap-one asymptotic over $\mathbb F_{729}$ remain open. The calculation is not independently reviewed or formalized in Lean.
 
+**Endpoint checkpoint:** The [inverse-phase note](full-gap/notes/inverse-phase-endpoint-2026-12-19.md) records exact cancellation in the top even-degree layer and a fixed-witness averaging interval below it. The proposed bounds cover only provisional subranges; the endpoint remains open.
+
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
 The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. **Status: not independently verified; novelty has not been established.** It has not been formalized in Lean. The full asymptotic at $q=729$ remains open. See the [review checklist](manuscripts/f6561/README.md).

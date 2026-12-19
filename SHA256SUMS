@@ -1,7 +1,7 @@
 6f731b4ef3dd9b699c0ea583797494cf630a44896081d6108f263fd9009b111b  .gitattributes
 ba378eb23fec4cfe222735f970e4aaf31bd3fddd52ce1901a349b2705655f3ea  .gitignore
 9e050293f4c335d4c96ad42fd0497c7c74c77bac76abb2d4a127a7c904ecb8a6  PROVENANCE.md
-6a6094ecf35f692e063ccef019f6453362bf5c1f29f75f6ceacf2dc1a5bfb1e7  README.md
+1b49a4296e936a0eb86bd09f542cbd0d8df3661506a57d76d5bc59eefd8f0d93  README.md
 e9d864b7d5e61ddd6ab08a58d51eb1d308556398cc50c0659d3d347d57675f53  full-gap/CHECKS.md
 85cc772fa74826da4bb8d950e651e83d6add1bc2beb2e1326d636bc904dfcd33  full-gap/FILES.txt
 84d0df300935b0e96e7ad9de9ee17eae8c2418546ac50a869871d11e10e3b52d  full-gap/README.md
@@ -196,6 +196,7 @@ c9307e8ec5a4c84492ab76477c8ca9f97479e42ed4f3bc42ba1ddcac578faa1e  full-gap/notes
 d7f228bebae8fb9ffe7cf9259836063faece4e878b0fa5eda3c820e4e7242710  full-gap/notes/half-degree-2026-12-17/q729-half-degree-mixed.md
 af99ced50ef3eed3b4dfb65fe8fb5eaebf465a0d38bcf1ae98d1c0de370c4ce5  full-gap/notes/half-degree-2026-12-17/q729-mixed-term-independent-audit.md
 ebaaa10a0023266cd665da42440997e15d0e3ad812085c3238678d1685415fb5  full-gap/notes/inverse-averages.md
+9611e7372fabd1f56d4106bd3e6de7bbb8dc49a55aa761fdbc089942c917e92a  full-gap/notes/inverse-phase-endpoint-2026-12-19.md
 908523a9637a0707a5612f78507988a824d8750408c57f43e8c0b5f8e02cbb03  full-gap/notes/joint-moment-2026-12-19.md
 44f33622f9faede2ef2643fefa10a0de5f52825fba51b64baf35af594dff1ea2  full-gap/notes/joint.md
 1f80e7507ae97c9dfddcf9d80e8885f5de0fabb6877bb3d9e73b9681a3a3d19d  full-gap/notes/paired.md
