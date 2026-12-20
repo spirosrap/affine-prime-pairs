@@ -2,13 +2,15 @@
 
 ## The question, in plain English
 
-How often are a polynomial **and that same polynomial plus 1** both prime-like? For polynomials, “prime-like” means **irreducible**: you can’t factor them into two polynomials of positive degree. It’s the same idea as integer twin primes, but for polynomials.
+How often are a polynomial and that same polynomial **plus 1** both prime? Here, a prime polynomial is one you can’t split into two polynomials of smaller positive degree using the same coefficient arithmetic. Mathematicians call it **irreducible**. It plays the role of a prime number, but it isn’t a prime number in disguise.
 
-For a small example, in arithmetic modulo 5, `T² + 2` and `T² + 3` are both irreducible. They differ by 1, and neither has a root. A quadratic that factors must have a root.
+**What does 729 mean?** Think of the coefficients as letters in a fixed alphabet. The *field* supplies 729 choices for each coefficient, along with rules for adding, multiplying, and dividing by nonzero elements. It’s built from arithmetic modulo 3, not modulo 729. In `T² + aT + b`, there are just two slots to fill, `a` and `b`. Each has 729 choices, and repeats are fine. A higher degree means more slots, not a bigger alphabet.
 
-**The goal at 729.** Keep the field fixed at 729 elements. Look at all degree-`n` polynomials with leading coefficient 1. The prediction is that the fraction for which both `P` and `P + 1` are irreducible is about a fixed constant divided by `n²`. The goal is to prove that this prediction becomes accurate in relative terms as the degree grows.
+**What counts as a pair?** Add 1 to the constant term and check that neither version factors. For example, in arithmetic modulo 5, `T² + 2` and `T² + 3` have no roots, so neither quadratic factors. At 729, **132,678 of the 531,441** quadratics with leading coefficient 1 pass both tests. That’s about one in four.
 
-**How I’m working on it.** I turn the count into sums with positive and negative terms, then look for cancellation. I use Astra to explore approaches and Lean to check selected exact identities. **The full result is open.** Lean checks some algebraic steps, not the remaining estimate for how the two factorizations interact.
+**What am I trying to prove?** Keep the field fixed at 729 and let the degree `n` grow. The prediction is that the fraction of degree-`n` polynomials with leading coefficient 1 that pass both tests is about **a specific constant divided by `n²`**, with the ratio tending to 1. This is the polynomial version of the [Hardy–Littlewood twin-prime prediction](https://arxiv.org/html/1808.04001#S1.SS1), not a step an integer twin-prime proof has to pass through.
+
+**What’s known?** [Infinitely many pairs already exist at 729](https://www.pollack-math.net/hyph8.pdf#page=2). The open question is how many there are at each large degree. [Sawin and Shusterman](https://annals.math.princeton.edu/2022/196-2/p01) proved this kind of counting formula for much larger fields. Their bounds on the error don’t reach 729. I use Astra to explore ways of making the positive and negative terms cancel, and Lean to check selected algebraic steps. Neither has settled the full count at 729.
 
 **Go deeper:** [The full problem and what would settle it](full-gap/README.md#what-would-settle-the-question) · [Latest working checkpoint](full-gap/notes/q729-signed-remainders-2026-12-20.md) · [Lean certificates](full-gap/lean/extra/adjacent-degree/README.md)
 
