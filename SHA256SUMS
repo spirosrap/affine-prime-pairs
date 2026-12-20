@@ -67,6 +67,9 @@ ca733feddc3a78bc17ffabad6ddf319e3a16780be280fed4466ed6859bc087ea  full-gap/forma
 0ec08db6d8c5889252de6e32125f8f3c2159ac0a2034133e12d54abd2265c038  full-gap/formal-reviews/signed.md
 947a89e18311b8b6b5dc0c63ea1691e00dd85c049055534b1d35cc605b76a598  full-gap/lean/ReviewReplay.lean
 fbec14727a2f59cce7294a57c5a1d2a9331a284fc9553e2132815ea128d738dc  full-gap/lean/build.py
+64b11d7d03a4c71f41cb548e4ff3b18c13e9012e33ec2b6c561bf9ac2647a8e5  full-gap/lean/extra/adjacent-degree/AdjacentDegree.lean
+fd4aebdf3478c56149ccf3b641472dec2ce3aa015eeb65e521541ea046c07e6e  full-gap/lean/extra/adjacent-degree/PrimitiveBridge.lean
+7712f67731871be03731fb8ddd0a95dd2012cba3e9ca775aa2ce201271919743  full-gap/lean/extra/adjacent-degree/README.md
 6468fa0119b04c8837b35cac1751485f2aa988e0f83efc706b54de088954c4ae  full-gap/lean/extra/low/Agreement.lean
 5274788bbd030eff4e3f7ad9390e9b5396cf8de917a4a3ab681de76f57368dd0  full-gap/lean/extra/low/AuditLowLimit.lean
 37aa1494f177c710753cbb3a4d3d1a14301a6ba9572f03deb871ee8e46016a51  full-gap/lean/extra/low/AuditReference.lean
@@ -200,7 +203,7 @@ ebaaa10a0023266cd665da42440997e15d0e3ad812085c3238678d1685415fb5  full-gap/notes
 908523a9637a0707a5612f78507988a824d8750408c57f43e8c0b5f8e02cbb03  full-gap/notes/joint-moment-2026-12-19.md
 44f33622f9faede2ef2643fefa10a0de5f52825fba51b64baf35af594dff1ea2  full-gap/notes/joint.md
 1f80e7507ae97c9dfddcf9d80e8885f5de0fabb6877bb3d9e73b9681a3a3d19d  full-gap/notes/paired.md
-80224b11d019bdabd457fd42846a06b4c3e7451af4d3d46cce32a195e5ac3199  full-gap/notes/q729-signed-remainders-2026-12-20.md
+50045511b2dd87a3fd625a8e92820419f33345cbe91c92d424b5e8e9fb66e3e5  full-gap/notes/q729-signed-remainders-2026-12-20.md
 bbad68d2cacf789b34bca551d062b3032a9a1e7ebc925eb5d0ada36524968974  full-gap/notes/regrouping.md
 fcfac77fd42f00b627f277ffd3b3fe56bc2735bc173cee6cc0181658759138c9  full-gap/notes/signed-denominators.md
 fe4fb72d7a4f7f080add7bb2695ecbbf8a7305626aefdfca938309c2bf69d8f4  full-gap/notes/transfer.md

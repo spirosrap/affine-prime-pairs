@@ -26,6 +26,8 @@ The working calculations report that the lower selected-divisor range and the co
 
 The remaining task is to bound the signed primitive determinant incidence with both Möbius factors, the common digit constraint and the shared lift-complement weights. The current comparison is $|\mathcal T|q^{-L-2N}\ll q^\Delta n^{-2+o(1)}$, leaving approximately $q^\Delta n^7$ to save. A positive-energy obstruction is a limitation of that upper-bound method, not a lower bound for the signed sum.
 
+**Lean verification:** The [standalone certificates](../lean/extra/adjacent-degree/README.md) now check the expanded polynomial primitive-triple bridge and the finite adjacent-degree cancellation, including the final boundary. The upstream expansion and the signed estimate remain outside these certificates.
+
 ## Review priorities
 
 1. Verify the lower-divisor removal from the original normalized sum, including coarse caps, shared weights, the signed cumulative moment and both prefix-sieve factors.
