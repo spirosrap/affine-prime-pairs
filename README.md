@@ -1,6 +1,18 @@
 # Affine prime pairs over finite fields
 
-**The full gap-one asymptotic over $\mathbb F_{729}$ is open.** For all monics of degree $n$, the new [research update](full-gap/README.md) gives Lean-checked reductions to signed sums, independent checks of specific estimates, and experimental approaches. The missing step is cancellation between the two coupled factorizations. Neither the finite tests nor the informal reductions establish it.
+## The question, in plain English
+
+How often are a polynomial **and that same polynomial plus 1** both prime-like? For polynomials, “prime-like” means **irreducible**: you can’t factor them into two polynomials of positive degree. It’s the same idea as integer twin primes, but for polynomials.
+
+For a small example, in arithmetic modulo 5, `T² + 2` and `T² + 3` are both irreducible. They differ by 1, and neither has a root. A quadratic that factors must have a root.
+
+**The goal at 729.** Keep the field fixed at 729 elements. Look at all degree-`n` polynomials with leading coefficient 1. The prediction is that the fraction for which both `P` and `P + 1` are irreducible is about a fixed constant divided by `n²`. The goal is to prove that this prediction becomes accurate in relative terms as the degree grows.
+
+**How I’m working on it.** I turn the count into sums with positive and negative terms, then look for cancellation. I use Astra to explore approaches and Lean to check selected exact identities. **The full result is open.** Lean checks some algebraic steps, not the remaining estimate for how the two factorizations interact.
+
+**Go deeper:** [The full problem and what would settle it](full-gap/README.md#what-would-settle-the-question) · [Latest working checkpoint](full-gap/notes/q729-signed-remainders-2026-12-20.md) · [Lean certificates](full-gap/lean/extra/adjacent-degree/README.md)
+
+## Technical checkpoints
 
 - [Full monic problem and current obstruction](full-gap/README.md) · [Offline builds and boundary tests](full-gap/CHECKS.md) · [Source records](full-gap/SOURCES.tsv)
 - [Original release](PROVENANCE.md) · [Update file list](full-gap/FILES.txt) · [Whole-tree checksums](SHA256SUMS)
