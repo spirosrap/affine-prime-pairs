@@ -10,7 +10,7 @@ How often are a polynomial and that same polynomial **plus 1** both prime? Here,
 
 **What am I trying to prove?** Keep the field fixed at 729 and let the degree `n` grow. The prediction is that the fraction of degree-`n` polynomials with leading coefficient 1 that pass both tests is about **a specific constant divided by `n²`**, with the ratio tending to 1. This is the polynomial version of the [Hardy–Littlewood twin-prime prediction](https://arxiv.org/html/1808.04001#S1.SS1), not a step an integer twin-prime proof has to pass through.
 
-**What’s known?** [Infinitely many pairs already exist at 729](https://www.pollack-math.net/hyph8.pdf#page=2). The open question is how many there are at each large degree. [Sawin and Shusterman](https://annals.math.princeton.edu/2022/196-2/p01) proved this kind of counting formula for much larger fields. Their bounds on the error don’t reach 729. I use Astra to explore ways of making the positive and negative terms cancel, and Lean to check selected algebraic steps. Neither has settled the full count at 729.
+**What’s known?** [Infinitely many pairs already exist at 729](https://www.pollack-math.net/hyph8.pdf#page=2). The question here is how many there are at each large degree. [Sawin and Shusterman](https://annals.math.princeton.edu/2022/196-2/p01) proved this kind of counting formula for much larger fields. Their bounds on the error don’t reach 729. I use Astra to explore ways of making the positive and negative terms cancel, and Lean to check selected algebraic steps. This project has not established the full count at 729. A recent external manuscript claims it; see the update below.
 
 **Go deeper:** [The full problem and what would settle it](full-gap/README.md#what-would-settle-the-question) · [Latest working checkpoint](full-gap/notes/q729-signed-remainders-2026-12-20.md) · [Lean certificates](full-gap/lean/extra/adjacent-degree/README.md)
 
@@ -21,13 +21,15 @@ These are versions of the same counting question, not rungs that a proof has to 
 | Field size | What’s known or being explored |
 | --- | --- |
 | **Below 729** | Small examples over 3 or 5 elements help check identities or count pairs by hand. The smaller powers of 3 are 3, 9, 27, 81, and 243. These examples and checks are not proofs of the large-degree formula. |
-| **729 = 3⁶** | The main target here. There are exact calculations and machine-checked algebraic steps, but the full count remains open. |
+| **729 = 3⁶** | The main target here. There are exact calculations and machine-checked algebraic steps, but this project does not prove the full count. |
 | **2,187 = 3⁷** | Exploratory drafts reduce the problem to a remaining cancellation estimate. The drafts I’ve checked do not finish the count. |
 | **6,561 = 3⁸** | A [separate draft argument for the full formula](manuscripts/f6561/shift-one-review-draft.md), not independently verified. |
 | **4,782,969 = 3¹⁴** | A larger test case for adapting the existing proof. The project explored a different split in the argument; this is not a published result of this project. |
 | **14,348,907 = 3¹⁵ and higher powers of 3** | Covered by the [published Sawin–Shusterman theorem](https://annals.math.princeton.edu/2022/196-2/p01). This is the first power of 3 in [their theorem’s range](https://arxiv.org/html/1808.04001#S1.SS1), not the first field where the formula could be true. |
 
 A [2026 preprint](https://hexagonmath.org/pdf/2612.01293) claims a broader range: odd field sizes of at least 50,000. In characteristic 3, that starts at 59,049. I list it separately from the peer-reviewed theorem; it would cover 3¹⁴ but not 729, 2,187, or 6,561.
+
+**20 December external manuscript.** [Du, Shen, and Wang’s Theorem 1.1(2)](https://github.com/429349613/fq-char3-two-point-chowla/blob/cd60063b8fe9579b0aba6f0d2b992882d8637dd3/paper/all-finite-fields-twin-goldbach/main.tex#L150-L156) claims the full count for every power of 3, including 729, 2,187, and 6,561. This is a manuscript claim, not an independently verified result here. A [small Lean audit](full-gap/lean/extra/char3-external-audit/README.md) checks the arithmetic of the case split and records the cancellation estimates that still need checking.
 
 **What if every polynomial case were proved?** That would settle the polynomial counting question. The ideas might inspire a proof for ordinary integer twins, but even a proof for every finite field would not by itself show that infinitely many integer pairs `p` and `p + 2` are prime.
 
@@ -46,7 +48,7 @@ Inspired by the Lean formalization accompanying [OpenAI’s Birch and Swinnerton
 
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
-The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. **Status: not independently verified; novelty has not been established.** It has not been formalized in Lean. The full asymptotic at $q=729$ remains open. See the [review checklist](manuscripts/f6561/README.md).
+The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. **Status: not independently verified; novelty has not been established.** It has not been formalized in Lean. The full asymptotic at $q=729$ is not proved by this project. See the [review checklist](manuscripts/f6561/README.md).
 
 ## Fixed gaps in quadratic compositions over $\mathbb F_{729}$
 
