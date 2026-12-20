@@ -9,6 +9,8 @@
 
 **Endpoint checkpoint:** The [inverse-phase note](full-gap/notes/inverse-phase-endpoint-2026-12-19.md) records exact cancellation in the top even-degree layer and a fixed-witness averaging interval below it. The proposed bounds cover only provisional subranges; the endpoint remains open.
 
+**20 December working checkpoint:** The [signed remainders note](full-gap/notes/q729-signed-remainders-2026-12-20.md) records a provisional mixed Fourier bound below the critical line and exact cancellation in the expanded even-degree benchmark. The remaining signed estimates are open. The new estimates are not independently reviewed or formalized in Lean.
+
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
 The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. **Status: not independently verified; novelty has not been established.** It has not been formalized in Lean. The full asymptotic at $q=729$ remains open. See the [review checklist](manuscripts/f6561/README.md).

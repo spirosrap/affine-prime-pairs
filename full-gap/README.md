@@ -16,6 +16,8 @@
 
 **19 December · Two-tail diagnostic:** [Centered signed correlation](notes/two-tail-diagnostic-2026-12-19.md). The single-tail bound saves in the first omitted both-cap case; the two tails reduce to an unproved prime-divisor-weighted Möbius contrast. This does not enlarge the published band.
 
+**20 December follow-up:** [Signed remainders at q=729](notes/q729-signed-remainders-2026-12-20.md). This working checkpoint separates the ambient critical strip from the even-degree primitive determinant benchmark and records the still-open signed estimates.
+
 ## What would settle the question
 
 Set $q=729$. Let $M_n$ contain all monics of degree $n$ in $\mathbb F_q[T]$. Count each $P\in M_n$ once when $P$ and $P+1$ are irreducible. Write this count as $N_n$. For monic irreducibles $\pi$ put
