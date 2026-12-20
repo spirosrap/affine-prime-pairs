@@ -14,6 +14,23 @@ How often are a polynomial and that same polynomial **plus 1** both prime? Here,
 
 **Go deeper:** [The full problem and what would settle it](full-gap/README.md#what-would-settle-the-question) · [Latest working checkpoint](full-gap/notes/q729-signed-remainders-2026-12-20.md) · [Lean certificates](full-gap/lean/extra/adjacent-degree/README.md)
 
+## Where the different field sizes stand
+
+These are versions of the same counting question, not rungs that a proof has to climb in order.
+
+| Field size | What’s known or being explored |
+| --- | --- |
+| **Below 729** | Small examples over 3 or 5 elements help check identities or count pairs by hand. The smaller powers of 3 are 3, 9, 27, 81, and 243. These examples and checks are not proofs of the large-degree formula. |
+| **729 = 3⁶** | The main target here. There are exact calculations and machine-checked algebraic steps, but the full count remains open. |
+| **2,187 = 3⁷** | Exploratory drafts reduce the problem to a remaining cancellation estimate. The drafts I’ve checked do not finish the count. |
+| **6,561 = 3⁸** | A [separate draft argument for the full formula](manuscripts/f6561/shift-one-review-draft.md), not independently verified. |
+| **4,782,969 = 3¹⁴** | A larger test case for adapting the existing proof. The project explored a different split in the argument; this is not a published result of this project. |
+| **14,348,907 = 3¹⁵ and higher powers of 3** | Covered by the [published Sawin–Shusterman theorem](https://annals.math.princeton.edu/2022/196-2/p01). This is the first power of 3 in [their theorem’s range](https://arxiv.org/html/1808.04001#S1.SS1), not the first field where the formula could be true. |
+
+A [2026 preprint](https://hexagonmath.org/pdf/2612.01293) claims a broader range: odd field sizes of at least 50,000. In characteristic 3, that starts at 59,049. I list it separately from the peer-reviewed theorem; it would cover 3¹⁴ but not 729, 2,187, or 6,561.
+
+**What if every polynomial case were proved?** That would settle the polynomial counting question. The ideas might inspire a proof for ordinary integer twins, but even a proof for every finite field would not by itself show that infinitely many integer pairs `p` and `p + 2` are prime.
+
 ## Technical checkpoints
 
 - [Full monic problem and current obstruction](full-gap/README.md) · [Offline builds and boundary tests](full-gap/CHECKS.md) · [Source records](full-gap/SOURCES.tsv)
