@@ -11,6 +11,8 @@
 
 **20 December working checkpoint:** The [signed remainders note](full-gap/notes/q729-signed-remainders-2026-12-20.md) records a provisional mixed Fourier bound below the critical line and exact cancellation in the expanded even-degree benchmark. The remaining signed estimates are open. The new estimates are not independently reviewed or formalized in Lean.
 
+Inspired by the Lean formalization accompanying [OpenAI’s Birch and Swinnerton-Dyer preprint](https://github.com/openai/math/blob/main/lean/docs/386.md), we isolated and [machine-checked two algebraic steps](full-gap/lean/extra/adjacent-degree/README.md) in the q=729 reduction: the primitive-triple reduction and the adjacent-degree cancellation. The BSD argument did not supply a new bound, and the main signed estimate remains open.
+
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
 The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. **Status: not independently verified; novelty has not been established.** It has not been formalized in Lean. The full asymptotic at $q=729$ remains open. See the [review checklist](manuscripts/f6561/README.md).
