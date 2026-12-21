@@ -2,6 +2,23 @@
 
 **20 December 2026.** This note reviews a public manuscript, not an accepted proof. The pinned source is Changlong Du, Zihao Shen, and HY Wang, [*On Twin Primes and Goldbach Representations over Finite Fields*, Theorem 1.1(2)](https://github.com/429349613/fq-char3-two-point-chowla/blob/cd60063b8fe9579b0aba6f0d2b992882d8637dd3/paper/all-finite-fields-twin-goldbach/main.tex#L150-L156).
 
+## Review draft and machine-checked full-period count
+
+- [Paper verification draft](Q729-verification-draft.md): reconstructs the argument for the field of size 729 and shifts +1 and −1 (the latter is needed when swapping the variables). It follows the pair-count normalization through smooth selection, the weighted row estimate, integrated minimal-prime deletion and the reflection step. It identifies the standard external estimates and the pinned reflection-kernel bound used. This is a review draft, not an end-to-end sign-off; the handwritten justification and the formal library’s broader analytic interfaces are not interchangeable.
+- [ReflectionSievePeriod.lean](ReflectionSievePeriod.lean): independently machine-checks the opened-sieve congruence $Q\mid AJ-1$ for monic $Q,J$, with $j=\deg J\ge\deg Q$. It proves the exact cardinality $q^{j-\deg Q}$ if $Q$ and $A$ are coprime and zero otherwise. This includes $j=\deg Q$, where a unit multiplier gives exactly one lift, and the modulus-one case. The two public count theorems depend only on `propext`, `Classical.choice` and `Quot.sound`. The calculation does not bound the short-interval, nonzero-frequency branch.
+- The separate 729 asymptotic endpoint still has explicit analytic assumptions. Checking this lemma does not discharge them.
+
+### Reproduce the Lean check
+
+Use the [companion project at commit `6dda866e5cf5748dc58e8f738143605e8f1e0dbe`](https://github.com/429349613/fq-char3-two-point-chowla/tree/6dda866e5cf5748dc58e8f738143605e8f1e0dbe/lean) and its pinned Lean 4.36.0 toolchain and Mathlib, not the Lean 4.24 setup used for the earlier audit in this directory. From the companion’s `lean/` directory, with its dependencies available:
+
+```sh
+lake build OddTwin.Core.Basic
+lake env lean -DwarningAsError=true /path/to/ReflectionSievePeriod.lean
+```
+
+The module prints the axiom lists for the two count statements.
+
 ## Does the statement cover this project?
 
 Yes. In the [count and error definitions](https://github.com/429349613/fq-char3-two-point-chowla/blob/cd60063b8fe9579b0aba6f0d2b992882d8637dd3/paper/all-finite-fields-twin-goldbach/main.tex#L110-L141), take the field size $q=3^6=729$, slope (1), and shift (+1). The count is over monic degree-$n$ irreducibles $P$ with $P+1$ also irreducible. The singular series agrees with the one in this repository because no irreducible polynomial divides the constant 1. The [counting identity](https://github.com/429349613/fq-char3-two-point-chowla/blob/cd60063b8fe9579b0aba6f0d2b992882d8637dd3/paper/all-finite-fields-twin-goldbach/main.tex#L246-L263) has no coincident-pair correction for slope 1. If valid, the theorem proves the full asymptotic at 729, as well as at 2,187 and 6,561. It is not just an existence or sparse-family result.
