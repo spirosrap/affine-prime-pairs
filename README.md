@@ -23,7 +23,7 @@ These are versions of the same counting question, not rungs that a proof has to 
 | **Below 729** | Small examples over 3 or 5 elements help check identities or count pairs by hand. The smaller powers of 3 are 3, 9, 27, 81, and 243. These examples and checks are not proofs of the large-degree formula. |
 | **729 = 3⁶** | The main target here. There are exact calculations and machine-checked algebraic steps, but this project does not prove the full count. |
 | **2,187 = 3⁷** | Exploratory drafts reduce the problem to a remaining cancellation estimate. The drafts I’ve checked do not finish the count. |
-| **6,561 = 3⁸** | A separate draft argument for the full formula, not independently verified. The [latest checkpoint](manuscripts/f6561/primitive-bypass-checkpoint.md) gives a replacement for the large-modulus step. |
+| **6,561 = 3⁸** | [Integrated draft ready for specialist review](manuscripts/f6561/q6561-integrated-review.md). An AI-assisted audit found no gap in the deduction from the cited estimates; no independent verification or novelty claim. |
 | **4,782,969 = 3¹⁴** | A larger test case for adapting the existing proof. The project explored a different split in the argument; this is not a published result of this project. |
 | **14,348,907 = 3¹⁵ and higher powers of 3** | Covered by the [published Sawin–Shusterman theorem](https://annals.math.princeton.edu/2022/196-2/p01). This is the first power of 3 in [their theorem’s range](https://arxiv.org/html/1808.04001#S1.SS1), not the first field where the formula could be true. |
 
@@ -48,9 +48,9 @@ Inspired by the Lean formalization accompanying [OpenAI’s Birch and Swinnerton
 
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
-The [shift-one draft](manuscripts/f6561/shift-one-review-draft.md) gives a deduction of the full monic pair asymptotic at $q=3^8=6561$ from three cited estimates. **Status: not independently verified; novelty has not been established.** It has not been formalized in Lean. The full asymptotic at $q=729$ is not proved by this project. See the [review checklist](manuscripts/f6561/README.md).
+The [integrated shift-one draft](manuscripts/f6561/q6561-integrated-review.md) is ready for specialist review. The AI-assisted end-to-end audit found no gap in the deduction from the cited estimates: it checked the progression range, both large-modulus branches, the total error, and prime-power removal. The revised argument uses the coprime case of Sawin–Shusterman’s Proposition 4.3 rather than Theorem 4.5.
 
-The [21 December checkpoint](manuscripts/f6561/primitive-bypass-checkpoint.md) gives a route around Theorem 4.5 and proves the particular square-counting bound the replacement needs. This removes one dependency from the proposed route; the combined proof and final error bound still need an end-to-end check.
+This is not independent verification, a Lean certificate, or a novelty claim. The [review checklist](manuscripts/f6561/README.md) identifies the inputs worth checking first. The original draft and the intermediate checkpoint are preserved. The $q=729$ status is unchanged.
 
 ## Fixed gaps in quadratic compositions over $\mathbb F_{729}$
 
