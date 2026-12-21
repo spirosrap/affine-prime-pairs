@@ -22,7 +22,7 @@ These are versions of the same counting question, not rungs that a proof has to 
 | --- | --- |
 | **Below 729** | Small examples over 3 or 5 elements help check identities or count pairs by hand. The smaller powers of 3 are 3, 9, 27, 81, and 243. These examples and checks are not proofs of the large-degree formula. |
 | **729 = 3⁶** | The main target here. There are exact calculations and machine-checked algebraic steps, but this project does not prove the full count. |
-| **2,187 = 3⁷** | Exploratory drafts reduce the problem to a remaining cancellation estimate. The drafts I’ve checked do not finish the count. |
+| **2,187 = 3⁷** | [Reduction to a central triangle](manuscripts/f2187/central-triangle-reduction.md). The note bounds the contribution outside the triangle; the signed cancellation inside it remains open. |
 | **6,561 = 3⁸** | [v2 draft ready for specialist review](manuscripts/f6561/shift-one-review-draft-v2.md). A continuous deduction from two cited estimates; not independently verified. |
 | **4,782,969 = 3¹⁴** | A larger test case for adapting the existing proof. The project explored a different split in the argument; this is not a published result of this project. |
 | **14,348,907 = 3¹⁵ and higher powers of 3** | Covered by the [published Sawin–Shusterman theorem](https://annals.math.princeton.edu/2022/196-2/p01). This is the first power of 3 in [their theorem’s range](https://arxiv.org/html/1808.04001#S1.SS1), not the first field where the formula could be true. |
@@ -45,6 +45,10 @@ A [2026 preprint](https://hexagonmath.org/pdf/2612.01293) claims a broader range
 **20 December working checkpoint:** The [signed remainders note](full-gap/notes/q729-signed-remainders-2026-12-20.md) records a provisional mixed Fourier bound below the critical line and exact cancellation in the expanded even-degree benchmark. The remaining signed estimates are open. The new estimates are not independently reviewed or formalized in Lean.
 
 Inspired by the Lean formalization accompanying [OpenAI’s Birch and Swinnerton-Dyer preprint](https://github.com/openai/math/blob/main/lean/docs/386.md), we isolated and [machine-checked two algebraic steps](full-gap/lean/extra/adjacent-degree/README.md) in the q=729 reduction: the primitive-triple reduction and the adjacent-degree cancellation. The BSD argument did not supply a new bound, and the main signed estimate remains open.
+
+## What remains over 2,187
+
+The [2187 reduction note](manuscripts/f2187/central-triangle-reduction.md) keeps the two divisor degrees separate. Using two cited estimates, it bounds the contribution outside a narrow triangle near two-thirds of the polynomial degree. The remaining signed sum in that triangle is the missing step. This is not a proof of the full asymptotic or a change to the status at 729 or 6,561.
 
 ## Separate analytic review draft over $\mathbb F_{6561}$
 
