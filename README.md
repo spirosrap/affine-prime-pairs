@@ -2,17 +2,33 @@
 
 ## The question, in plain English
 
-How often are a polynomial and that same polynomial **plus 1** both prime? Here, a prime polynomial is one you can’t split into two polynomials of smaller positive degree using the same coefficient arithmetic. Mathematicians call it **irreducible**. It plays the role of a prime number, but it isn’t a prime number in disguise.
+How often are a polynomial and that same polynomial **plus 1** both prime? Adding 1 changes only the constant term. Whether that tiny change preserves primality is the question behind this project.
 
-**What does 729 mean?** Think of the coefficients as letters in a fixed alphabet. The *field* supplies 729 choices for each coefficient, along with rules for adding, multiplying, and dividing by nonzero elements. It’s built from arithmetic modulo 3, not modulo 729. In `T² + aT + b`, there are just two slots to fill, `a` and `b`. Each has 729 choices, and repeats are fine. A higher degree means more slots, not a bigger alphabet.
+### What makes a polynomial prime?
 
-**What counts as a pair?** Add 1 to the constant term and check that neither version factors. For example, in arithmetic modulo 5, `T² + 2` and `T² + 3` have no roots, so neither quadratic factors. At 729, **132,678 of the 531,441** quadratics with leading coefficient 1 pass both tests. That’s about one in four.
+The connection to prime numbers is **factorization**. The number `15` splits as `3 × 5`. The polynomial `T² − 1` splits as `(T − 1)(T + 1)`. A prime polynomial is one you **cannot** split into two positive-degree polynomials using coefficients from the same field. The usual word is **irreducible**. You don’t plug in a number for `T` to turn it into an ordinary prime.
 
-**What am I trying to prove?** Keep the field fixed at 729 and let the degree `n` grow. The prediction is that the fraction of degree-`n` polynomials with leading coefficient 1 that pass both tests is about **a specific constant divided by `n²`**, with the ratio tending to 1. This is the polynomial version of the [Hardy–Littlewood twin-prime prediction](https://arxiv.org/html/1808.04001#S1.SS1), not a step an integer twin-prime proof has to pass through.
+A root is a clue to a factor: if `P(a) = 0`, then `T − a` divides `P(T)`. For a quadratic, that’s enough: any split would have to produce two linear factors. For higher degrees, checking roots alone can miss a split, such as a quartic that factors into two quadratics.
 
-**What’s known?** [Infinitely many pairs already exist at 729](https://www.pollack-math.net/hyph8.pdf#page=2). The question here is how many there are at each large degree. [Sawin and Shusterman](https://annals.math.princeton.edu/2022/196-2/p01) proved this kind of counting formula for much larger fields. Their bounds on the error don’t reach 729. I use Astra to explore ways of making the positive and negative terms cancel, and Lean to check selected algebraic steps. This project has not established the full count at 729. A recent external manuscript claims it; see the update below.
+### Try it with five numbers
 
-**Go deeper:** [The full problem and what would settle it](full-gap/README.md#what-would-settle-the-question) · [Latest working checkpoint](full-gap/notes/q729-signed-remainders-2026-12-20.md) · [Lean certificates](full-gap/lean/extra/adjacent-degree/README.md)
+Use the numbers `0, 1, 2, 3, 4`, with all arithmetic taken modulo 5. The modulo rule isn’t a separate trick for testing roots; **it’s the arithmetic of this example**. For instance, `3² = 9` leaves remainder `4`, so `3² + 1 = 0` in this field. That makes `3` a root of `T² + 1`.
+
+Now try `P(T) = T² + 2` and `P(T) + 1 = T² + 3`. The only possible squares modulo 5 are `0, 1, 4`. The two equations would need a square of `3` and `2`, respectively. Neither has a root, so both are prime polynomials. That’s one pair you can check by hand.
+
+### What does 729 count?
+
+It counts **choices for each coefficient**, not the number of slots. In `T² + aT + b`, there are two slots to fill because the leading coefficient is fixed at 1. Each has 729 choices, and repeats are allowed. A degree-`n` polynomial with leading coefficient 1 (called **monic**) has `n` free slots. The field has 729 elements and is built from arithmetic modulo 3; it is **not** ordinary arithmetic modulo 729.
+
+### What makes the count interesting to me?
+
+I can check a pair by hand in the toy example. At 729, there are exactly **132,678 pairs among 531,441 monic quadratics**, about one in four. But I want to know what happens as the degree grows while those 729 coefficient choices stay fixed. The prediction says the fraction is asymptotic to **a specific constant divided by `n²`**: the ratio of the actual fraction to that prediction should tend to 1.
+
+The part I find fascinating is why the prediction should work. The two tests share almost the entire polynomial, so treating them as independent misses something. For instance, modulo any prime polynomial `R`, the remainders `0` and `−1` make one side or the other divisible by `R`. These local restrictions explain where the predicted constant comes from, but they don’t prove that the errors from the two tests cancel at large degrees. That’s what I’m exploring with Astra; I use Lean to check selected algebraic steps.
+
+**Where things stand:** [Infinitely many pairs already exist at 729](https://www.pollack-math.net/hyph8.pdf#page=2), and [Sawin and Shusterman](https://annals.math.princeton.edu/2022/196-2/p01) proved the counting formula for much larger fields. This project has not proved the full count at 729; see the external manuscript and audit below. This is the polynomial analogue of the [Hardy–Littlewood prediction](https://arxiv.org/html/1808.04001#S1.SS1), not a proof or a required step toward integer twin primes.
+
+**Go deeper:** [The full problem and what would settle it](full-gap/README.md#what-would-settle-the-question) · [Working checkpoint](full-gap/notes/q729-signed-remainders-2026-12-20.md) · [Lean certificates](full-gap/lean/extra/adjacent-degree/README.md)
 
 ## Where the different field sizes stand
 
