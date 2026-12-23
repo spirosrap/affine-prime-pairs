@@ -1,5 +1,7 @@
 # Independent scope check: Du–Shen–Wang in characteristic three
 
+> **23 December 2026 update:** This is the historical audit of the earlier version. The corrected v0.6.0 main theorem has now passed independent Lean source replay, including the exact 729 specialization. See the [latest verification record](../../../notes/du-shen-wang-v060-replay.md) for scope and evidence.
+
 **20 December 2026.** This note reviews a public manuscript, not an accepted proof. The pinned source is Changlong Du, Zihao Shen, and HY Wang, [*On Twin Primes and Goldbach Representations over Finite Fields*, Theorem 1.1(2)](https://github.com/429349613/fq-char3-two-point-chowla/blob/cd60063b8fe9579b0aba6f0d2b992882d8637dd3/paper/all-finite-fields-twin-goldbach/main.tex#L150-L156).
 
 ## Review draft and machine-checked full-period count

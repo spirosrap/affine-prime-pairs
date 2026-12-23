@@ -1,0 +1,104 @@
+{
+  "upstream_commit": "0067966c1d5da5fc120c44c781298c73e64e5f6c",
+  "source_zip_sha256": "84ce9321e07aa0f2b26f4df4f87c77d8fd8946d7f01fa5f6eb586ae0406d94dd",
+  "source_replay": {
+    "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "modules": 2224,
+    "source_graph": "44f6840df211effd58c79d23856048880ae9f1e628daf1d487df5b728a652d24",
+    "linux_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+  },
+  "platform_counts": {
+    "macmini": 1767,
+    "thinkbook": 457
+  },
+  "source_audit": "CHECKED 77539 declarations, 0 nonstandard axioms",
+  "q729_axioms": "'Article.Verified.shift_one_729' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "supplement": {
+    "pass_count": 24,
+    "audit": "CHECKED 237 declarations, 0 nonstandard axioms",
+    "fixed_product_selection": "'PaperThree.Lattice.fixed_product_selection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "export": {
+    "status": "passed",
+    "kernel_host": "macmini",
+    "completed_at": "2026-12-24T00:17:49+02:00",
+    "output": "Lean default kernel accepts the solution",
+    "matching_linux_export_sha256": "de06b736d75f150c46ee4f825b9c14502a5cbaf42b4e9941e9776785bf7a7ce2",
+    "linux_kernel_replay": "stopped after successful Mac replay",
+    "report": {
+      "meta": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "version": "4.36.0"
+        }
+      },
+      "bytes": 2267527034,
+      "sha256": "de06b736d75f150c46ee4f825b9c14502a5cbaf42b4e9941e9776785bf7a7ce2",
+      "lines": 41756178,
+      "objects": {
+        "expression": 40743646,
+        "theorem": 111199
+      },
+      "named_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "roots": {
+        "Article.Verified.seven_bound": {
+          "all": [
+            868983
+          ],
+          "levelParams": [
+            7
+          ],
+          "name": 868983,
+          "type": 40737402,
+          "value": 40737415
+        },
+        "Article.theorem_1_1": {
+          "all": [
+            868995
+          ],
+          "levelParams": [
+            7
+          ],
+          "name": 868995,
+          "type": 40737503,
+          "value": 40737519
+        },
+        "Article.theorem_1_1_with_orders": {
+          "all": [
+            869127
+          ],
+          "levelParams": [
+            7
+          ],
+          "name": 869127,
+          "type": 40743595,
+          "value": 40743615
+        },
+        "Article.Verified.two_fields": {
+          "all": [
+            869138
+          ],
+          "levelParams": [
+            7
+          ],
+          "name": 869138,
+          "type": 40743624,
+          "value": 40743645
+        }
+      },
+      "leanchecker": 0
+    }
+  }
+}

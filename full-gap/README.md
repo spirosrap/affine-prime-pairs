@@ -1,16 +1,18 @@
 # Gap one among all monic polynomials over $\mathbb F_{729}$
 
-**Open problem · 16 December 2026.** Lean verifies several ways to express the missing cancellation and proves estimates on parts of the sum. The two factorizations are coupled by a difference of one. We still lack a bound on their remaining **joint signed contribution**. The [original theorem](../README.md) concerns a thin family of quadratic compositions. Its positive density within that family does not give the full count. The general odd-field note remains **UNVERIFIED**.
+**Status update · 23–24 December 2026.** The exact all-monic shift-one asymptotic at 729 is established by Du–Shen–Wang’s external theorem and its independently replayed Lean proof. See the [verification record](notes/du-shen-wang-v060-replay.md). The following notes preserve the historical route, whose separate signed cancellation remains unproved.
+
+**Historical checkpoint · 16 December 2026.** Lean verifies several ways to express the missing cancellation and proves estimates on parts of the sum. The two factorizations are coupled by a difference of one. We still lack a bound on their remaining **joint signed contribution**. The [original theorem](../README.md) concerns a thin family of quadratic compositions. Its positive density within that family does not give the full count. The general odd-field note remains **UNVERIFIED**.
 
 [Build and test these results](CHECKS.md) · [Frozen versions](REVISIONS.tsv) · [Sources and changes](SOURCES.tsv) · [Update paths](FILES.txt)
 
-**17 December follow-up:** [Fourier and determinant working note](notes/fourier-and-determinant-2026-12-17.md). The note records a low-frequency reduction, a limitation of determinant completion, and a proposed conditional estimate for pairs hitting many prime-degree segments. The full asymptotic remains open.
+**17 December follow-up:** [Fourier and determinant working note](notes/fourier-and-determinant-2026-12-17.md). The note records a low-frequency reduction, a limitation of determinant completion, and a proposed conditional estimate for pairs hitting many prime-degree segments. The full asymptotic remained open by this route.
 
 **17 December · Full-count reduction:** The [half-degree working calculation](notes/half-degree-2026-12-17/q729-half-degree-mixed.md) writes $\Lambda=K-H$ for all positive-degree monics, including prime powers. The $K\times K$ term gives the singular series; both mixed terms are $O(d\,2^{-d/2})$. Separate AI-assisted audits check the [mixed bound](notes/half-degree-2026-12-17/q729-mixed-term-independent-audit.md) and [three high-degree exclusions](notes/half-degree-2026-12-17/q729-HH-region-independent-audit.md) from the cited estimates. The remaining signed $H\times H$ sum is over $\min(a,b)>0.60d$, $\min(a,b)>0.825\max(a,b)$ and $a+b<1.575d$. In particular, it still includes $a=b=0.70d$. Its vanishing is unproved. This calculation is not formalized in Lean, and no novelty or peer review is claimed.
 
 **18 December follow-up:** [Centered distinct-prime correlation](notes/centered-prime-pairs-2026-12-18.md). A fixed-slope four-shift input removes the whole inverse-class mean in one rank-zero block. The centered correlation with growing slopes remains open.
 
-**19 December follow-up:** [Ambient Fourier bands for the two-Möbius branch](notes/ambient-fourier-bands-2026-12-19.md). An AI-assisted working estimate covers denominators through degree $0.45n$ in the test cell and gives a uniform degree box for the upper band. The remaining frequencies and the full asymptotic are open.
+**19 December follow-up:** [Ambient Fourier bands for the two-Möbius branch](notes/ambient-fourier-bands-2026-12-19.md). An AI-assisted working estimate covers denominators through degree $0.45n$ in the test cell and gives a uniform degree box for the upper band. The remaining frequencies and the full asymptotic were open by this route.
 
 **19 December · Joint-averaging follow-up:** [Fourth-moment estimate](notes/joint-moment-2026-12-19.md). The broader uniform range comes from averaging the product of the two character sums, with endpoint checks for the conductor bounds.
 

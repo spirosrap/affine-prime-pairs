@@ -220,3 +220,5 @@ A	full-gap/reviews/signed.md
 A	full-gap/reviews/smooth-and-inverse.md
 A	full-gap/reviews/transfer.md
 A	full-gap/reviews/two-marks.md
+A	full-gap/notes/du-shen-wang-v060-replay.md
+A	full-gap/notes/du-shen-wang-v060-replay-evidence.json
